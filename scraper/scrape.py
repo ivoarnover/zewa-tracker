@@ -77,6 +77,11 @@ def is_match(name):
     return ok
 
 
+def confirmed(pid):
+    """Product Ivo confirmed by hand (store page/photo) although its name doesn't say so: P["confirmed"][store]."""
+    return str(pid) in P.get("confirmed", {}).get(RUN["store"], ())
+
+
 def check_cutoff(count, limit):
     """A store returned a full page: there may be more products we didn't see."""
     if limit and count >= limit:
@@ -175,8 +180,8 @@ def is_deluxe_tp(name):
     n = name.lower()
     # Zewa Deluxe only (incl. Delicate Care, Pure White, Lavender); Zewa Everyday is excluded
     # napkins, tissues, kitchen rolls and wet wipes are excluded; a roll count must be present
-    # "Lavender Dreams" and "Delicate Care" are Deluxe lines; some stores leave the word Deluxe out (K-Rauta, Rimi)
-    return (("delux" in n or "lavender dreams" in n or "delicate care" in n) and "everyday" not in n
+    # "Lavender Dreams", "Camomile Comfort" and "Delicate Care" are Deluxe lines; some stores leave the word out (K-Rauta, Rimi)
+    return ((re.search(r"delux|lavender dreams|camomile comfort|delicate care", n) is not None) and "everyday" not in n
             and not re.search(r"salvr|rätik|ratik|majapidamis|niisk|köögi", n)
             and rolls_of(name) is not None)
 
@@ -305,7 +310,7 @@ def rimi():
         if not m:
             continue
         j = json.loads(html.unescape(m.group(1)))
-        if not is_match(j["name"]) or "Ei ole saadaval" in chunk:
+        if not (confirmed(j["id"]) or is_match(j["name"])) or "Ei ole saadaval" in chunk:
             continue
         href = re.search(r'href="(/epood/ee/tooted/[^"]+)"', chunk)
         old = re.search(r"Tavahind:\s*([\d.,]+)", chunk)
@@ -391,7 +396,7 @@ def krauta():
         code = path.rstrip("/").rsplit("/", 1)[-1]
         if not x.get("in_stock"):
             continue
-        if code not in P.get("confirmed", {}).get("K-Rauta", ()) and not is_match(name):
+        if not confirmed(code) and not is_match(name):
             continue
         g = {p.get("price_group_id"): p for p in x.get("prices") or []}.get(1, {})
         price, before = g.get("price") or x.get("price_default"), g.get("compare_at_price") or 0
@@ -567,7 +572,8 @@ PRODUCTS = {
         bauhof_url="https://www.bauhof.ee/et/c/kodu-ja-sisustus/kodupaber/tualettpaberid", wolt_category="kodupaber",
         stores=["Selver", "Bauhof", "Rimi", "Barbora", "Coop", "Coop kliendileht", "Coop Lasnamäe (Wolt)", "K-Rauta"],
         # products Ivo confirmed as Deluxe (by the photo) although the store's name doesn't say so
-        confirmed={"K-Rauta": {"8vq3"}},  # Tualettpaber Zewa, 3 kiht, 8 tk
+        confirmed={"K-Rauta": {"8vq3"},   # Tualettpaber Zewa, 3 kiht, 8 tk
+                   "Rimi": {"768612"}},   # Tualettpaber Zewa ns 4 rulli (product page title says Deluxe)
         may_be_empty={"Coop kliendileht"},  # Zewa is only in the leaflet some weeks
         info={"title": "Zewa Deluxe Price Watch", "what": "Zewa Deluxe toilet paper", "unit": "roll", "units": "rolls",
               "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."}),

@@ -2779,6 +2779,21 @@
     "valid_until": null
    },
    {
+    "best": 5.99,
+    "best_type": "loyalty",
+    "campaign": null,
+    "id": "9ewn",
+    "loyalty": 5.99,
+    "loyalty_label": "Lojaalsushind",
+    "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk",
+    "per_roll": 0.749,
+    "regular": 8.79,
+    "rolls": 8,
+    "store": "K-Rauta",
+    "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-camomile-comfort-3072-19-3-kiht-8-tk/9ewn",
+    "valid_until": null
+   },
+   {
     "best": 5.65,
     "best_type": "loyalty",
     "campaign": null,
@@ -2794,9 +2809,7 @@
     "valid_until": null
    }
   ],
-  "review": [
-   "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk"
-  ],
+  "review": [],
   "warning": null
  },
  "zewa/Rimi": {
@@ -2832,6 +2845,21 @@
     "valid_until": null
    },
    {
+    "best": 3.39,
+    "best_type": "regular",
+    "campaign": null,
+    "id": "768612",
+    "loyalty": null,
+    "loyalty_label": null,
+    "name": "Tualettpaber Zewa ns 4 rulli",
+    "per_roll": 0.848,
+    "regular": 3.39,
+    "rolls": 4,
+    "store": "Rimi",
+    "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-ns-4-rulli/p/768612",
+    "valid_until": null
+   },
+   {
     "best": 6.19,
     "best_type": "regular",
     "campaign": null,
@@ -2847,9 +2875,7 @@
     "valid_until": null
    }
   ],
-  "review": [
-   "Tualettpaber Zewa ns 4 rulli"
-  ],
+  "review": [],
   "warning": null
  },
  "zewa/Selver": {
