@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:57+00:00",
+ "updated": "2026-11-30T11:45+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,8 +8,36 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [],
+ "review": [
+  {
+   "store": "K-Rauta",
+   "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk"
+  },
+  {
+   "store": "Rimi",
+   "name": "Tualettpaber Zewa Delicate Care, 24 rul."
+  },
+  {
+   "store": "Rimi",
+   "name": "Tualettpaber Zewa ns 4 rulli"
+  }
+ ],
  "offers": [
+  {
+   "store": "K-Rauta",
+   "id": "7qr7",
+   "name": "Tualettpaber Zewa Deluxe Pure White, 3 kiht, 32 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-deluxe-pure-white-3-kiht-32-tk/7qr7",
+   "rolls": 32,
+   "regular": 22.9,
+   "campaign": null,
+   "loyalty": 11.99,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 11.99,
+   "best_type": "loyalty",
+   "per_roll": 0.375
+  },
   {
    "store": "Bauhof",
    "id": "673165",
@@ -134,6 +162,36 @@
    "best": 21.9,
    "best_type": "regular",
    "per_roll": 0.684
+  },
+  {
+   "store": "K-Rauta",
+   "id": "8vq3",
+   "name": "Tualettpaber Zewa, 3 kiht, 8 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-3-kiht-8-tk/8vq3",
+   "rolls": 8,
+   "regular": 9.59,
+   "campaign": null,
+   "loyalty": 5.65,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 5.65,
+   "best_type": "loyalty",
+   "per_roll": 0.706
+  },
+  {
+   "store": "K-Rauta",
+   "id": "164kl",
+   "name": "Tualettpaber Zewa Lavender Dreams, 3 kiht, 8 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-lavender-dreams-3-kiht-8-tk/164kl",
+   "rolls": 8,
+   "regular": 8.79,
+   "campaign": null,
+   "loyalty": 5.99,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 5.99,
+   "best_type": "loyalty",
+   "per_roll": 0.749
   },
   {
    "store": "Barbora",
@@ -407,49 +465,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 6,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-11-29",
+   "last_ok": "2026-11-30",
+   "error": null,
+   "warning": null
+  },
+  "K-Rauta": {
+   "ok": true,
+   "count": 3,
+   "last_ok": "2026-11-30",
    "error": null,
    "warning": null
   }
