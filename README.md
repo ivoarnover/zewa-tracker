@@ -60,7 +60,7 @@ Daily price trackers for a few products in Estonian shops, run for free on GitHu
 | Kaupmees | beers | `kaupmees.ee/et/alkohol-ja-tubakas/olled?brand=PÕHJALA` cards | prices shown without VAT ("+KM"): 24% added; "Soodushind -X%" |
 | Viinarannasta | beers | `viinarannasta.ee/shop?search=põhjala` cards | see Safeguards |
 
-Checked and not used: K-Rauta, 1a.ee, Hansapost, Kaup24 (block GitHub's servers); Apotheka, Benu (products loaded in the
+Checked and not used: 1a.ee, Hansapost, Kaup24 (block GitHub's servers); Apotheka, Benu (products loaded in the
 browser); Lidl (no grocery data, only leaflets with own brands); Bolt Coop Tartu (browser only); Liviko, Charlot (no
 usable Põhjala listing); Taig (removed on request); odavkorv.ee and pood.bebo.ee (aggregators of stores already read).
 Viinarannasta has no public product feed; a request for an allowlist or feed was drafted.
