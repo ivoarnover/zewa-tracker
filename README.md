@@ -35,7 +35,7 @@ Daily price trackers for a few products in Estonian shops, run for free on GitHu
   that changed over 40% since yesterday.
 - "Check these" also lists products that look relevant but weren't understood (no pack size; beer names not linked to a known beer),
   and Zewa toilet paper with no line name or an unknown one (e.g. K-Rauta "Zewa, 3 kiht, 16 tk"). Once Ivo confirms one is Deluxe
-  (by the photo), its store product code goes into `confirmed` in the Zewa config. "Lavender Dreams" counts as Deluxe; Everyday, Classic, Just1, Moll don't.
+  (by the photo), its store product code goes into `confirmed` in the Zewa config. "Lavender Dreams" and "Delicate Care" count as Deluxe; Everyday, Classic, Just1, Moll don't.
 - "No longer found": items seen in the last 60 days but not today; after 60 days they are dropped from the pages
   (history stays in the CSV files).
 - Viinarannasta (Imunify360 bot protection on its host) sometimes shows GitHub's servers a "One moment, please..." page.

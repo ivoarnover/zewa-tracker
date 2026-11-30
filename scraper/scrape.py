@@ -175,8 +175,8 @@ def is_deluxe_tp(name):
     n = name.lower()
     # Zewa Deluxe only (incl. Delicate Care, Pure White, Lavender); Zewa Everyday is excluded
     # napkins, tissues, kitchen rolls and wet wipes are excluded; a roll count must be present
-    # "Lavender Dreams" is a Deluxe scent (Selver, Rimi, Barbora, Coop name it Deluxe; K-Rauta leaves the word out)
-    return (("delux" in n or "lavender dreams" in n) and "everyday" not in n
+    # "Lavender Dreams" and "Delicate Care" are Deluxe lines; some stores leave the word Deluxe out (K-Rauta, Rimi)
+    return (("delux" in n or "lavender dreams" in n or "delicate care" in n) and "everyday" not in n
             and not re.search(r"salvr|rätik|ratik|majapidamis|niisk|köögi", n)
             and rolls_of(name) is not None)
 
