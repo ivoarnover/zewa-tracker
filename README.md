@@ -33,7 +33,9 @@ Daily price trackers for a few products in Estonian shops, run for free on GitHu
   fails. Campaigns past their end date don't count. API stores are covered too.
 - C. Odd prices go to "Check these" with a note (the run doesn't fail): a campaign shown after its end date, or a price per unit
   that changed over 40% since yesterday.
-- "Check these" also lists products that look relevant but weren't understood (no pack size; beer names not linked to a known beer).
+- "Check these" also lists products that look relevant but weren't understood (no pack size; beer names not linked to a known beer),
+  and Zewa toilet paper with no line name or an unknown one (e.g. K-Rauta "Zewa, 3 kiht, 16 tk"). Once Ivo confirms one is Deluxe
+  (by the photo), its store product code goes into `confirmed` in the Zewa config. "Lavender Dreams" counts as Deluxe; Everyday, Classic, Just1, Moll don't.
 - "No longer found": items seen in the last 60 days but not today; after 60 days they are dropped from the pages
   (history stays in the CSV files).
 - Viinarannasta (Imunify360 bot protection on its host) sometimes shows GitHub's servers a "One moment, please..." page.
@@ -47,6 +49,7 @@ Daily price trackers for a few products in Estonian shops, run for free on GitHu
 | Rimi | all | search page HTML, `data-gtm-eec-product` JSON | campaign vs "Tavahind"; no EAN |
 | Barbora | all | `barbora.ee/api/eshop/v1/search?query=` | AITÄH: `promotion.loyaltyCardRequired`, `oldPrice`; no EAN |
 | Bauhof | Zewa | toilet paper category page HTML (in-stock items only) | "Meistriklubi hind" club price, shown without logging in (`club-information`, since Nov 2026; older `tier-price` still read) |
+| K-Rauta | Zewa, Huggies | search page `?q=`; the page embeds its product list as JSON (48 per page, more pages fetched up to `totalItemCount`), in-stock only | "Lojaalsushind" loyalty price (shown without logging in) |
 | Coop (Haapsalu e-shop) | all | WooCommerce Store API `coophaapsalu.ee/wp-json/wc/store/v1/products?search=` | own shelf prices; SKU = EAN; names use "tk" for rolls |
 | Coop kliendileht | Zewa, Huggies | coop.ee/kliendileht links (+ Hoiame soodsana); iPaper page JSON "enrichments" have name + price | weekly leaflet = Säästukaart until end date; undated lists = regular |
 | Coop Lasnamäe (Wolt) | all | Wolt consumer assortment API, category paged (50 per page) | delivery price; `barcode_gtin` |

@@ -175,7 +175,8 @@ def is_deluxe_tp(name):
     n = name.lower()
     # Zewa Deluxe only (incl. Delicate Care, Pure White, Lavender); Zewa Everyday is excluded
     # napkins, tissues, kitchen rolls and wet wipes are excluded; a roll count must be present
-    return ("delux" in n and "everyday" not in n
+    # "Lavender Dreams" is a Deluxe scent (Selver, Rimi, Barbora, Coop name it Deluxe; K-Rauta leaves the word out)
+    return (("delux" in n or "lavender dreams" in n) and "everyday" not in n
             and not re.search(r"salvr|rätik|ratik|majapidamis|niisk|köögi", n)
             and rolls_of(name) is not None)
 
@@ -191,8 +192,14 @@ def rolls_of(name):
 
 def near_zewa(name):
     n = name.lower()
-    return ("delux" in n and "everyday" not in n and rolls_of(name) is None
-            and not re.search(r"salvr|rätik|ratik|majapidamis|niisk|köögi", n))
+    if re.search(r"salvr|rätik|ratik|majapidamis|niisk|köögi|märg", n) or "everyday" in n:
+        return False
+    if "delux" in n:  # Deluxe without a roll count
+        return rolls_of(name) is None
+    # Zewa toilet paper with no line name or an unknown one (K-Rauta "Zewa, 3 kiht, 16 tk", "Camomile Comfort"):
+    # may be Deluxe; Ivo confirms by the photo, then the product goes into P["confirmed"]
+    return ("zewa" in n and re.search(r"tualett|wc", n) is not None
+            and not re.search(r"classic|nature|kids|soft|just ?1|moll", n))
 
 
 def near_huggies(name):
@@ -359,6 +366,41 @@ def bauhof():
     return out
 
 
+def krauta():
+    # K-Rauta: the search page embeds its product list as JSON (default price, loyalty "Lojaalsushind", stock).
+    # 48 products per page; fetch more pages until totalItemCount is covered (Huggies has ~90 results).
+    items, total = [], None
+    for page in range(1, 4):
+        url = "https://www.k-rauta.ee/otsing?q=" + P["term"] + ("&page=" + str(page) if page > 1 else "")
+        raw = fetch(url).replace('\\"', '"').replace("\\\\", "\\")
+        i = raw.find('"searchProducts":[')
+        if i < 0:
+            raise RuntimeError("product data not found on search page (layout changed?)")
+        got, _ = json.JSONDecoder().raw_decode(raw[i + len('"searchProducts":'):])
+        items += got
+        m = re.search(r'"totalItemCount":(\d+)', raw)
+        total = int(m.group(1)) if m else len(items)
+        if len(items) >= total or not got:
+            break
+        time.sleep(2)
+    if len(items) < total:
+        warn(f"returned {len(items)} of {total} results; some products may be missing")
+    out = []
+    for x in items:
+        name, path = x["title"]["et"], x["url"]["et"]
+        code = path.rstrip("/").rsplit("/", 1)[-1]
+        if not x.get("in_stock"):
+            continue
+        if code not in P.get("confirmed", {}).get("K-Rauta", ()) and not is_match(name):
+            continue
+        g = {p.get("price_group_id"): p for p in x.get("prices") or []}.get(1, {})
+        price, before = g.get("price") or x.get("price_default"), g.get("compare_at_price") or 0
+        loyalty = ((x.get("price_groups") or {}).get("loyalty") or {}).get("price")
+        out.append(offer("K-Rauta", code, name, "https://www.k-rauta.ee" + path, before if before > price else price,
+                         price if before > price else None, loyalty, "Lojaalsushind"))
+    return out
+
+
 def coop():
     # Coop has no central e-shop; Coop Haapsalu's WooCommerce Store API is the only public Coop price source found.
     return woo("Coop", "https://coophaapsalu.ee")
@@ -516,20 +558,23 @@ def juku():
 
 
 ALL_STORES = {"Selver": selver, "Bauhof": bauhof, "Rimi": rimi, "Barbora": barbora, "Coop": coop,
-              "Coop kliendileht": coop_leaflet, "Coop Lasnamäe (Wolt)": wolt_coop, "Lapseriided.com": lapseriided, "DEPO": depo, "Juku": juku}
+              "Coop kliendileht": coop_leaflet, "Coop Lasnamäe (Wolt)": wolt_coop, "Lapseriided.com": lapseriided, "DEPO": depo, "Juku": juku,
+              "K-Rauta": krauta}
 
 PRODUCTS = {
     "zewa": dict(
         data_dir="docs/data", good_price=0.35, term="zewa", match=is_deluxe_tp, near=near_zewa, count=rolls_of,
         bauhof_url="https://www.bauhof.ee/et/c/kodu-ja-sisustus/kodupaber/tualettpaberid", wolt_category="kodupaber",
-        stores=["Selver", "Bauhof", "Rimi", "Barbora", "Coop", "Coop kliendileht", "Coop Lasnamäe (Wolt)"],
+        stores=["Selver", "Bauhof", "Rimi", "Barbora", "Coop", "Coop kliendileht", "Coop Lasnamäe (Wolt)", "K-Rauta"],
+        # products Ivo confirmed as Deluxe (by the photo) although the store's name doesn't say so
+        confirmed={"K-Rauta": {"8vq3"}},  # Tualettpaber Zewa, 3 kiht, 8 tk
         may_be_empty={"Coop kliendileht"},  # Zewa is only in the leaflet some weeks
         info={"title": "Zewa Deluxe Price Watch", "what": "Zewa Deluxe toilet paper", "unit": "roll", "units": "rolls",
               "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."}),
     "huggies": dict(
         data_dir="docs/huggies/data", good_price=0.30, term="huggies", match=is_huggies_pants5_boy, near=near_huggies, count=diapers_of,
         wolt_category="mähkmed",
-        stores=["Selver", "Rimi", "Barbora", "Coop", "Coop kliendileht", "Coop Lasnamäe (Wolt)", "Lapseriided.com", "DEPO", "Juku"],
+        stores=["Selver", "Rimi", "Barbora", "Coop", "Coop kliendileht", "Coop Lasnamäe (Wolt)", "Lapseriided.com", "DEPO", "Juku", "K-Rauta"],
         juku_slug=r"huggies.*(s5-|5-suurus|5\.-suurus).*boy|huggies.*boy.*(s5-|5-suurus)",
         juku_skip=r"girl|elite|overnight|extra-care|swim|dry",
         may_be_empty={"Coop kliendileht", "Coop Lasnamäe (Wolt)", "Coop"},

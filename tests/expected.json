@@ -158,6 +158,27 @@
   "review": [],
   "warning": null
  },
+ "huggies/K-Rauta": {
+  "offers": [
+   {
+    "best": 20.09,
+    "best_type": "loyalty",
+    "campaign": null,
+    "id": "vjd3",
+    "loyalty": 20.09,
+    "loyalty_label": "Lojaalsushind",
+    "name": "Püksmähkmed Huggies Pants, 5 suurus, 12 - 17 kg, 48 tk",
+    "per_roll": 0.419,
+    "regular": 31.59,
+    "rolls": 48,
+    "store": "K-Rauta",
+    "url": "https://www.k-rauta.ee/p/puksmahkmed-huggies-pants-5-suurus-12-17-kg-48-tk/vjd3",
+    "valid_until": null
+   }
+  ],
+  "review": [],
+  "warning": null
+ },
  "huggies/Lapseriided.com": {
   "offers": [
    {
@@ -2725,6 +2746,59 @@
   "review": [],
   "warning": null
  },
+ "zewa/K-Rauta": {
+  "offers": [
+   {
+    "best": 11.99,
+    "best_type": "loyalty",
+    "campaign": null,
+    "id": "7qr7",
+    "loyalty": 11.99,
+    "loyalty_label": "Lojaalsushind",
+    "name": "Tualettpaber Zewa Deluxe Pure White, 3 kiht, 32 tk",
+    "per_roll": 0.375,
+    "regular": 22.9,
+    "rolls": 32,
+    "store": "K-Rauta",
+    "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-deluxe-pure-white-3-kiht-32-tk/7qr7",
+    "valid_until": null
+   },
+   {
+    "best": 5.99,
+    "best_type": "loyalty",
+    "campaign": null,
+    "id": "164kl",
+    "loyalty": 5.99,
+    "loyalty_label": "Lojaalsushind",
+    "name": "Tualettpaber Zewa Lavender Dreams, 3 kiht, 8 tk",
+    "per_roll": 0.749,
+    "regular": 8.79,
+    "rolls": 8,
+    "store": "K-Rauta",
+    "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-lavender-dreams-3-kiht-8-tk/164kl",
+    "valid_until": null
+   },
+   {
+    "best": 5.65,
+    "best_type": "loyalty",
+    "campaign": null,
+    "id": "8vq3",
+    "loyalty": 5.65,
+    "loyalty_label": "Lojaalsushind",
+    "name": "Tualettpaber Zewa, 3 kiht, 8 tk",
+    "per_roll": 0.706,
+    "regular": 9.59,
+    "rolls": 8,
+    "store": "K-Rauta",
+    "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-3-kiht-8-tk/8vq3",
+    "valid_until": null
+   }
+  ],
+  "review": [
+   "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk"
+  ],
+  "warning": null
+ },
  "zewa/Rimi": {
   "offers": [
    {
@@ -2773,7 +2847,9 @@
     "valid_until": null
    }
   ],
-  "review": [],
+  "review": [
+   "Tualettpaber Zewa ns 4 rulli"
+  ],
   "warning": null
  },
  "zewa/Selver": {
