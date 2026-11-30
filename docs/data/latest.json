@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:45+00:00",
+ "updated": "2026-11-30T13:43+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,20 +8,7 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [
-  {
-   "store": "K-Rauta",
-   "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk"
-  },
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa Delicate Care, 24 rul."
-  },
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa ns 4 rulli"
-  }
- ],
+ "review": [],
  "offers": [
   {
    "store": "K-Rauta",
@@ -183,6 +170,21 @@
    "id": "164kl",
    "name": "Tualettpaber Zewa Lavender Dreams, 3 kiht, 8 tk",
    "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-lavender-dreams-3-kiht-8-tk/164kl",
+   "rolls": 8,
+   "regular": 8.79,
+   "campaign": null,
+   "loyalty": 5.99,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 5.99,
+   "best_type": "loyalty",
+   "per_roll": 0.749
+  },
+  {
+   "store": "K-Rauta",
+   "id": "9ewn",
+   "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-camomile-comfort-3072-19-3-kiht-8-tk/9ewn",
    "rolls": 8,
    "regular": 8.79,
    "campaign": null,
@@ -427,6 +429,21 @@
    "per_roll": 0.838
   },
   {
+   "store": "Rimi",
+   "id": "768612",
+   "name": "Tualettpaber Zewa ns 4 rulli",
+   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-ns-4-rulli/p/768612",
+   "rolls": 4,
+   "regular": 3.39,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": null,
+   "valid_until": null,
+   "best": 3.39,
+   "best_type": "regular",
+   "per_roll": 0.848
+  },
+  {
    "store": "Coop Lasnamäe (Wolt)",
    "id": "63ed786223430d03e267d3be",
    "name": "Zewa Deluxe tualettpaber 3-kihiline, 8rl",
@@ -478,7 +495,7 @@
   },
   "Rimi": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "last_ok": "2026-11-30",
    "error": null,
    "warning": null
@@ -513,7 +530,7 @@
   },
   "K-Rauta": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "last_ok": "2026-11-30",
    "error": null,
    "warning": null
