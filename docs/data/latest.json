@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:43+00:00",
+ "updated": "2026-12-01T21:07+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,8 +8,34 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [],
+ "review": [
+  {
+   "store": "Bauhof",
+   "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 8 RULLI",
+   "note": "price per roll 0.474 € yesterday, 0.749 € today"
+  },
+  {
+   "store": "Selver",
+   "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
+   "note": "price per roll 0.499 € yesterday, 0.786 € today"
+  }
+ ],
  "offers": [
+  {
+   "store": "Bauhof",
+   "id": "725169",
+   "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 3-KIHILINE 32 RULLI PAKIS",
+   "url": "https://www.bauhof.ee/et/p/725169/tualettpaber-zewa-deluxe-delicate-care-3-kihiline-32-rulli-pakis",
+   "rolls": 32,
+   "regular": null,
+   "campaign": 8.88,
+   "loyalty": null,
+   "loyalty_label": null,
+   "valid_until": null,
+   "best": 8.88,
+   "best_type": "campaign",
+   "per_roll": 0.278
+  },
   {
    "store": "K-Rauta",
    "id": "7qr7",
@@ -24,36 +50,6 @@
    "best": 11.99,
    "best_type": "loyalty",
    "per_roll": 0.375
-  },
-  {
-   "store": "Bauhof",
-   "id": "673165",
-   "name": "TUALETTPABER ZEWA DELUX 3-KIHILINE VALGE 16 RULLI",
-   "url": "https://www.bauhof.ee/et/p/673165/tualettpaber-zewa-delux-3-kihiline-valge-16-rulli",
-   "rolls": 16,
-   "regular": null,
-   "campaign": 6.49,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": "30.11.2026",
-   "best": 6.49,
-   "best_type": "campaign",
-   "per_roll": 0.406
-  },
-  {
-   "store": "Bauhof",
-   "id": "725169",
-   "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 3-KIHILINE 32 RULLI PAKIS",
-   "url": "https://www.bauhof.ee/et/p/725169/tualettpaber-zewa-deluxe-delicate-care-3-kihiline-32-rulli-pakis",
-   "rolls": 32,
-   "regular": 17.99,
-   "campaign": null,
-   "loyalty": 13.49,
-   "loyalty_label": "Meistriklubi hind",
-   "valid_until": null,
-   "best": 13.49,
-   "best_type": "loyalty",
-   "per_roll": 0.422
   },
   {
    "store": "Coop",
@@ -87,37 +83,6 @@
    "per_roll": 0.437
   },
   {
-   "store": "Bauhof",
-   "id": "740232",
-   "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 8 RULLI",
-   "url": "https://www.bauhof.ee/et/p/740232/tualettpaber-zewa-deluxe-delicate-care-8-rulli",
-   "rolls": 8,
-   "regular": null,
-   "campaign": 3.79,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": "30.11.2026",
-   "best": 3.79,
-   "best_type": "campaign",
-   "per_roll": 0.474
-  },
-  {
-   "store": "Selver",
-   "id": "H000069917",
-   "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
-   "url": "https://www.selver.ee/tualettpaber-deluxe-lavender-dreams-3-kihiline-zewa-8-rl",
-   "rolls": 8,
-   "regular": 6.29,
-   "campaign": null,
-   "loyalty": 3.99,
-   "loyalty_label": "Partnerkaart",
-   "valid_until": null,
-   "ean": "7322540409864",
-   "best": 3.99,
-   "best_type": "loyalty",
-   "per_roll": 0.499
-  },
-  {
    "store": "Coop Lasnamäe (Wolt)",
    "id": "63ed786223430d03e267d36b",
    "name": "Zewa Deluxe Delicate Care tualettpaber 3-kihiline, 16 rulli",
@@ -135,20 +100,19 @@
    "per_roll": 0.511
   },
   {
-   "store": "Coop",
-   "id": "50156",
-   "name": "Tualettpaber Zewa Deluxe 3kih 32tk valge",
-   "url": "https://coophaapsalu.ee/toode/zewa-deluxe-t-paber-3kih-32tk-valge/",
-   "rolls": 32,
-   "regular": 21.9,
+   "store": "Bauhof",
+   "id": "673165",
+   "name": "TUALETTPABER ZEWA DELUX 3-KIHILINE VALGE 16 RULLI",
+   "url": "https://www.bauhof.ee/et/p/673165/tualettpaber-zewa-delux-3-kihiline-valge-16-rulli",
+   "rolls": 16,
+   "regular": 11.99,
    "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
+   "loyalty": 8.99,
+   "loyalty_label": "Meistriklubi hind",
    "valid_until": null,
-   "ean": "7322541033600",
-   "best": 21.9,
-   "best_type": "regular",
-   "per_roll": 0.684
+   "best": 8.99,
+   "best_type": "loyalty",
+   "per_roll": 0.562
   },
   {
    "store": "K-Rauta",
@@ -164,6 +128,21 @@
    "best": 5.65,
    "best_type": "loyalty",
    "per_roll": 0.706
+  },
+  {
+   "store": "Bauhof",
+   "id": "740232",
+   "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 8 RULLI",
+   "url": "https://www.bauhof.ee/et/p/740232/tualettpaber-zewa-deluxe-delicate-care-8-rulli",
+   "rolls": 8,
+   "regular": 7.99,
+   "campaign": null,
+   "loyalty": 5.99,
+   "loyalty_label": "Meistriklubi hind",
+   "valid_until": null,
+   "best": 5.99,
+   "best_type": "loyalty",
+   "per_roll": 0.749
   },
   {
    "store": "K-Rauta",
@@ -382,6 +361,22 @@
    "per_roll": 0.786
   },
   {
+   "store": "Selver",
+   "id": "H000069917",
+   "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
+   "url": "https://www.selver.ee/tualettpaber-deluxe-lavender-dreams-3-kihiline-zewa-8-rl",
+   "rolls": 8,
+   "regular": 6.29,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": "Partnerkaart",
+   "valid_until": null,
+   "ean": "7322540409864",
+   "best": 6.29,
+   "best_type": "regular",
+   "per_roll": 0.786
+  },
+  {
    "store": "Bauhof",
    "id": "766826",
    "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 3-KIHILINE, 4 RULLI",
@@ -482,56 +477,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
-   "warning": null
+   "warning": "loyalty prices on 1 product(s) yesterday, none today; check the store page"
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
-   "warning": null
+   "warning": "product 768328 shows 0.46 € that was not read; layout may have changed; product 7065659 shows 0.54 € that was not read; layout may have changed; product 768612 shows 0.67 € that was not read; layout may have changed; product 423097 shows 0.54 € that was not read; layout may have changed"
   },
   "Barbora": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
-   "count": 6,
-   "last_ok": "2026-11-30",
+   "count": 5,
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   }

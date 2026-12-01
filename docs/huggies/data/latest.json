@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:43+00:00",
+ "updated": "2026-12-01T21:08+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -8,7 +8,18 @@
   "units": "diapers",
   "about": "Only Huggies Pants size 5 (12-17 kg) Boy diapers are tracked, including Little Movers, any pack size. Packs that don't say Boy or Girl are included; Girl, Extra Care, Overnights and other lines are left out."
  },
- "review": [],
+ "review": [
+  {
+   "store": "Rimi",
+   "name": "Püksmähkmed Huggies Pants 5,12-17kg 48tk",
+   "note": "price per diaper 0.271 € yesterday, 0.437 € today"
+  },
+  {
+   "store": "Selver",
+   "name": "Püksmähkmed Pants 5 Box Boy, HUGGIES, 12-17 kg/68 tk",
+   "note": "price per diaper 0.307 € yesterday, 0.440 € today"
+  }
+ ],
  "offers": [
   {
    "store": "Juku",
@@ -56,35 +67,19 @@
    "per_roll": 0.261
   },
   {
-   "store": "Rimi",
-   "id": "7158516",
-   "name": "Püksmähkmed Huggies Pants 5,12-17kg 48tk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/lastekaubad/mahkmed/puksmahkmed/puksmahkmed-huggies-pants-5-12-17kg-48tk/p/7158516",
+   "store": "Barbora",
+   "id": "1253351",
+   "name": "Püksmähkmed HUGGIES S5 Boy 12-17kg 48tk",
+   "url": "https://barbora.ee/p/puksmahkmed-huggies-s-5-boy-12-17-kg-48-tk",
    "rolls": 48,
-   "regular": 19.89,
-   "campaign": 12.99,
-   "loyalty": null,
-   "loyalty_label": null,
+   "regular": 20.29,
+   "campaign": null,
+   "loyalty": 12.99,
+   "loyalty_label": "AITÄH kaart",
    "valid_until": null,
    "best": 12.99,
-   "best_type": "campaign",
-   "per_roll": 0.271
-  },
-  {
-   "store": "Selver",
-   "id": "H000106959",
-   "name": "Püksmähkmed Pants 5 Box Boy, HUGGIES, 12-17 kg/68 tk",
-   "url": "https://www.selver.ee/puksmahkmed-pants-5-box-boy-huggies-12-17-kg-68-tk",
-   "rolls": 68,
-   "regular": 29.9,
-   "campaign": null,
-   "loyalty": 20.9,
-   "loyalty_label": "Partnerkaart",
-   "valid_until": null,
-   "ean": "5029053564128",
-   "best": 20.9,
    "best_type": "loyalty",
-   "per_roll": 0.307
+   "per_roll": 0.271
   },
   {
    "store": "Lapseriided.com",
@@ -117,6 +112,22 @@
    "best": 11.2,
    "best_type": "campaign",
    "per_roll": 0.35
+  },
+  {
+   "store": "Selver",
+   "id": "H000154803",
+   "name": "Püksmähkmed Pants Little Movers 5 Boy 12-17kg, HUGGIES, 48 tk",
+   "url": "https://www.selver.ee/puksmahkmed-pants-little-movers-5-boy-12-17kg-huggies-48-tk",
+   "rolls": 48,
+   "regular": 22.9,
+   "campaign": 17.99,
+   "loyalty": 17.99,
+   "loyalty_label": "Partnerkaart",
+   "valid_until": "2027-01-04 23:59:59",
+   "ean": "5029053547619",
+   "best": 17.99,
+   "best_type": "campaign",
+   "per_roll": 0.375
   },
   {
    "store": "Lapseriided.com",
@@ -181,19 +192,35 @@
    "per_roll": 0.419
   },
   {
-   "store": "Barbora",
-   "id": "1253351",
-   "name": "Püksmähkmed HUGGIES S5 Boy 12-17kg 48tk",
-   "url": "https://barbora.ee/p/puksmahkmed-huggies-s-5-boy-12-17-kg-48-tk",
+   "store": "Rimi",
+   "id": "7158516",
+   "name": "Püksmähkmed Huggies Pants 5,12-17kg 48tk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/lastekaubad/mahkmed/puksmahkmed/puksmahkmed-huggies-pants-5-12-17kg-48tk/p/7158516",
    "rolls": 48,
-   "regular": 20.29,
+   "regular": 20.99,
    "campaign": null,
    "loyalty": null,
    "loyalty_label": null,
    "valid_until": null,
-   "best": 20.29,
+   "best": 20.99,
    "best_type": "regular",
-   "per_roll": 0.423
+   "per_roll": 0.437
+  },
+  {
+   "store": "Selver",
+   "id": "H000106959",
+   "name": "Püksmähkmed Pants 5 Box Boy, HUGGIES, 12-17 kg/68 tk",
+   "url": "https://www.selver.ee/puksmahkmed-pants-5-box-boy-huggies-12-17-kg-68-tk",
+   "rolls": 68,
+   "regular": 29.9,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": "Partnerkaart",
+   "valid_until": null,
+   "ean": "5029053564128",
+   "best": 29.9,
+   "best_type": "regular",
+   "per_roll": 0.44
   },
   {
    "store": "Lapseriided.com",
@@ -228,22 +255,6 @@
    "per_roll": 0.441
   },
   {
-   "store": "Selver",
-   "id": "H000154803",
-   "name": "Püksmähkmed Pants Little Movers 5 Boy 12-17kg, HUGGIES, 48 tk",
-   "url": "https://www.selver.ee/puksmahkmed-pants-little-movers-5-boy-12-17kg-huggies-48-tk",
-   "rolls": 48,
-   "regular": 22.9,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": "Partnerkaart",
-   "valid_until": "2027-01-04 23:59:59",
-   "ean": "5029053547619",
-   "best": 22.9,
-   "best_type": "regular",
-   "per_roll": 0.477
-  },
-  {
    "store": "Coop Lasnamäe (Wolt)",
    "id": "63ed786223430d03e267d52a",
    "name": "Huggies Pants 5 Boy püksmähkmed 12-17kg/48tk",
@@ -265,70 +276,70 @@
   "Selver": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
-   "warning": null
+   "warning": "campaign prices on 1 product(s) yesterday, none today; check the store page"
   },
   "Barbora": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Lapseriided.com": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "DEPO": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "Juku": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "error": null,
    "warning": null
   }
