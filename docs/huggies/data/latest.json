@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:08+00:00",
+ "updated": "2026-12-03T02:20+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -8,18 +8,7 @@
   "units": "diapers",
   "about": "Only Huggies Pants size 5 (12-17 kg) Boy diapers are tracked, including Little Movers, any pack size. Packs that don't say Boy or Girl are included; Girl, Extra Care, Overnights and other lines are left out."
  },
- "review": [
-  {
-   "store": "Rimi",
-   "name": "Püksmähkmed Huggies Pants 5,12-17kg 48tk",
-   "note": "price per diaper 0.271 € yesterday, 0.437 € today"
-  },
-  {
-   "store": "Selver",
-   "name": "Püksmähkmed Pants 5 Box Boy, HUGGIES, 12-17 kg/68 tk",
-   "note": "price per diaper 0.307 € yesterday, 0.440 € today"
-  }
- ],
+ "review": [],
  "offers": [
   {
    "store": "Juku",
@@ -57,14 +46,14 @@
    "name": "Mähkmed Pants Huggies 5.suur./12-17kg/48tk Boy",
    "url": "https://online.depo.ee/product/199094",
    "rolls": 48,
-   "regular": 12.55,
+   "regular": 12.97,
    "campaign": null,
    "loyalty": null,
    "loyalty_label": null,
    "valid_until": null,
-   "best": 12.55,
+   "best": 12.97,
    "best_type": "regular",
-   "per_roll": 0.261
+   "per_roll": 0.27
   },
   {
    "store": "Barbora",
@@ -276,70 +265,70 @@
   "Selver": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
-   "warning": "campaign prices on 1 product(s) yesterday, none today; check the store page"
+   "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Lapseriided.com": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "DEPO": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "Juku": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "error": null,
    "warning": null
   }
