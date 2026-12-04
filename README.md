@@ -46,7 +46,7 @@ Daily price trackers for a few products in Estonian shops, run for free on GitHu
 | Store | Used for | Source | Loyalty / notes |
 |---|---|---|---|
 | Selver | all | catalog JSON API `.../vue_storefront_catalog_et/product/_search?q=` | Partnerkaart = `product_group_price` or customer group 1; EAN `product_main_ean` |
-| Rimi | all | search page HTML, `data-gtm-eec-product` JSON | campaign vs "Tavahind"; no EAN |
+| Rimi | all | search page HTML, `data-gtm-eec-product` JSON | campaign vs "Tavahind"; no EAN Since Dec 2026 the Rimi card price is a label on the product photo (`rimi_label`: Rimi card badge = loyalty, other badge = campaign); the card's own price is then the regular price. |
 | Barbora | all | `barbora.ee/api/eshop/v1/search?query=` | AITÄH: `promotion.loyaltyCardRequired`, `oldPrice`; no EAN |
 | Bauhof | Zewa | toilet paper category page HTML (in-stock items only) | "Meistriklubi hind" club price, shown without logging in (`club-information`, since Nov 2026; older `tier-price` still read) |
 | K-Rauta | Zewa, Huggies | search page `?q=`; the page embeds its product list as JSON (48 per page, more pages fetched up to `totalItemCount`), in-stock only | "Lojaalsushind" loyalty price (shown without logging in) |
