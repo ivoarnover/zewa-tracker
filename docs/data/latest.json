@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:19+00:00",
+ "updated": "2026-12-04T04:18+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,13 +8,7 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [
-  {
-   "store": "Selver",
-   "name": "Tualettpaber Delux Delicate Care 3-kihiline, ZEWA, 16 rl",
-   "note": "price per roll 0.781 € yesterday, 0.437 € today"
-  }
- ],
+ "review": [],
  "offers": [
   {
    "store": "Bauhof",
@@ -472,56 +466,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": "product 768328 shows 0.46 € that was not read; layout may have changed; product 7065659 shows 0.54 € that was not read; layout may have changed; product 768612 shows 0.67 € that was not read; layout may have changed; product 423097 shows 0.54 € that was not read; layout may have changed"
   },
   "Barbora": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-03",
+   "last_ok": "2026-12-04",
    "error": null,
    "warning": null
   }
