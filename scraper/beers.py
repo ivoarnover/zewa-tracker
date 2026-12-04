@@ -10,7 +10,7 @@ Exits 1 if a store failed (after writing data), so GitHub emails the owner.
 import csv, datetime as dt, gzip, html, json, os, re, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from scrape import fetch, clean, num, UA, replay, record, unread_prices, shown_prices, vanished, odd_prices, RETRY_LATER, in_grace  # noqa: E402
+from scrape import fetch, clean, num, UA, replay, record, unread_prices, shown_prices, vanished, odd_prices, rimi_label, RETRY_LATER, in_grace  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "docs", "pohjala", "data")
@@ -176,10 +176,17 @@ def rimi():
             continue
         href = re.search(r'href="(/epood/ee/tooted/[^"]+)"', chunk)
         old = re.search(r"Tavahind:\s*([\d.,]+)", chunk)
+        kind, label_price = rimi_label(chunk)
         problem = unread_prices(chunk[:chunk.find("Lisa ostukorvi") if "Lisa ostukorvi" in chunk else 6000],
-                                [j["price"], old.group(1) if old else None])
+                                [j["price"], old.group(1) if old else None, label_price], loyalty_read=kind == "loyalty")
         if problem:
             warn(f"product {j['id']} {problem}")
+        if kind:  # price label on the photo (Rimi card price or campaign)
+            regular = old.group(1) if old else j["price"]
+            out.append(offer("Rimi", j["name"], "https://www.rimi.ee" + href.group(1) if href else "",
+                             label_price if kind == "campaign" else regular, regular,
+                             label_price if kind == "loyalty" else None, "Rimi kaart" if kind == "loyalty" else None))
+            continue
         out.append(offer("Rimi", j["name"], "https://www.rimi.ee" + href.group(1) if href else "",
                          j["price"], old.group(1) if old else j["price"]))
     return out

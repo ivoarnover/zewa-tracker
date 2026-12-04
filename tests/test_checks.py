@@ -33,6 +33,18 @@ class CheckA(unittest.TestCase):
         self.assertIsNone(scrape.unread_prices("Rimi kaardiga 2,99 €", [2.99], loyalty_read=True))
 
 
+class RimiLabel(unittest.TestCase):
+    def test_card_price_label_on_photo(self):
+        # Dec 2026: Rimi shows its card price as a label on the photo, with the unit price under it
+        card = ('<div class="price-label__body"> <img src="/epood/front/images/promotion-labels/rimi-card.OxtUhYjl.png" alt="">'
+                '<div class="price-label__price"> <span class="major">3</span> <div class="minor"> <span class="cents">69</span>'
+                ' <span class="currency">€</span> </div> </div> <div class="price-per-unit"> 0,46 €/tk </div> </div>'
+                '<span class="sr-only"> 6.19 € per tk </span>')
+        self.assertEqual(scrape.rimi_label(card), ("loyalty", 3.69))
+        self.assertIsNone(scrape.unread_prices(card, [6.19, 3.69], loyalty_read=True))
+        self.assertIn("0.46", scrape.unread_prices(card.replace("price-per-unit", "x"), [6.19, 3.69], True) or "")
+
+
 class CheckB(unittest.TestCase):
     kinds = {"loyalty": lambda o: o.get("loyalty"), "campaign": lambda o: o.get("campaign")}
 

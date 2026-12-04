@@ -105,8 +105,19 @@ def card_text(fragment):
     return html.unescape(re.sub(r"<[^>]+>", " ", s))
 
 
+def rimi_label(chunk):
+    """Rimi's price label on the product photo (since Dec 2026): ("loyalty", price) when it carries the Rimi card
+    badge, ("campaign", price) for other promotion labels, else (None, None)."""
+    m = re.search(r'price-label__body.*?promotion-labels/([\w-]+)[^"]*".*?class="major">\s*(\d+)\s*<.*?class="cents">\s*(\d+)\s*<',
+                  chunk, re.S)
+    if not m:
+        return None, None
+    return ("loyalty" if "rimi-card" in m.group(1) else "campaign"), int(m.group(2)) + int(m.group(3)) / 100
+
+
 def shown_prices(fragment):
     """Euro prices a product card shows, leaving out per-kg/per-litre prices and bottle deposits."""
+    fragment = re.sub(r'<div class="price-per-unit">.*?</div>', " ", fragment, flags=re.S)  # Rimi label unit price
     t = re.sub(r"pant\s*[\d.,]+\s*€", " ", card_text(fragment), flags=re.I)
     t = re.sub(r"ühiku\s+kohta:?(\s*[\d.,]+\s*€\s*/\s*\w+)+", " ", t, flags=re.I)  # Rimi unit price, e.g. 0,77 €/tk per roll
     return {round(int(m.group(1)) + int(m.group(2)) / 100, 2)
@@ -316,11 +327,16 @@ def rimi():
         old = re.search(r"Tavahind:\s*([\d.,]+)", chunk)
         card = re.search(r"kaardiga|Mina Rimi", chunk, re.I)
         url = "https://www.rimi.ee" + href.group(1) if href else ""
+        kind, label_price = rimi_label(chunk)
         problem = unread_prices(chunk[:chunk.find("Lisa ostukorvi") if "Lisa ostukorvi" in chunk else 6000],
-                                [j["price"], old.group(1) if old else None], loyalty_read=bool(card))
+                                [j["price"], old.group(1) if old else None, label_price], loyalty_read=bool(card) or kind == "loyalty")
         if problem:
             warn(f"product {j['id']} {problem}")
-        if old and card:
+        if kind:  # price label on the photo: card price or campaign; the card's own price is then the regular one
+            regular = old.group(1) if old else j["price"]
+            out.append(offer("Rimi", j["id"], j["name"], url, regular, label_price if kind == "campaign" else None,
+                             label_price if kind == "loyalty" else None, "Rimi kaart"))
+        elif old and card:
             out.append(offer("Rimi", j["id"], j["name"], url, old.group(1), None, j["price"], "Rimi kaart"))
         else:
             out.append(offer("Rimi", j["id"], j["name"], url, old.group(1) if old else j["price"],
