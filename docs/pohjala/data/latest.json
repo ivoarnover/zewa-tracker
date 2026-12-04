@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:19+00:00",
+ "updated": "2026-12-04T06:58+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -1205,6 +1205,22 @@
   },
   {
    "store": "Selver",
+   "name": "Kosmos, PÕHJALA, 440 ml",
+   "url": "https://www.selver.ee/kosmos-pohjala-440-ml",
+   "ean": "4742976018028",
+   "key": "kosmos",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 3.42,
+   "best": 2.79,
+   "best_type": "campaign",
+   "loyalty_label": null,
+   "per_can": 2.79,
+   "beer": "kosmos",
+   "per_litre": 6.34
+  },
+  {
+   "store": "Selver",
    "name": "Punane Laager, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/punane-laager-pohjala-440-ml",
    "ean": "4742976016734",
@@ -1234,22 +1250,6 @@
    "per_can": 2.99,
    "beer": "velvet winter",
    "per_litre": 9.06
-  },
-  {
-   "store": "Selver",
-   "name": "Kosmos, PÕHJALA, 440 ml",
-   "url": "https://www.selver.ee/kosmos-pohjala-440-ml",
-   "ean": "4742976018028",
-   "key": "kosmos",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.42,
-   "best": 2.79,
-   "best_type": "campaign",
-   "loyalty_label": null,
-   "per_can": 2.79,
-   "beer": "kosmos",
-   "per_litre": 6.34
   },
   {
    "store": "Selver",
@@ -1285,22 +1285,6 @@
   },
   {
    "store": "Selver",
-   "name": "Õlu Orange Gose, PÕHJALA, 440 ml",
-   "url": "https://www.selver.ee/olu-orange-gose-pohjala-440-ml",
-   "ean": "4742976019001",
-   "key": "orange gose",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.39,
-   "best": 3.39,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.39,
-   "beer": "orange gose",
-   "per_litre": 7.7
-  },
-  {
-   "store": "Selver",
    "name": "Saturnus, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/saturnus-pohjala-440-ml",
    "ean": "4742976015911",
@@ -1314,6 +1298,22 @@
    "per_can": 1.99,
    "beer": "saturnus",
    "per_litre": 4.52
+  },
+  {
+   "store": "Selver",
+   "name": "Õlu Orange Gose, PÕHJALA, 440 ml",
+   "url": "https://www.selver.ee/olu-orange-gose-pohjala-440-ml",
+   "ean": "4742976019001",
+   "key": "orange gose",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 3.39,
+   "best": 3.39,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.39,
+   "beer": "orange gose",
+   "per_litre": 7.7
   },
   {
    "store": "Selver",
@@ -1333,22 +1333,6 @@
   },
   {
    "store": "Selver",
-   "name": "Õlu Uus Maailm, PÕHJALA, 440 ml",
-   "url": "https://www.selver.ee/olu-uus-maailm-pohjala-440-ml",
-   "ean": "4742976018981",
-   "key": "uus maailm",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.49,
-   "best": 3.49,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.49,
-   "beer": "uus maailm",
-   "per_litre": 7.93
-  },
-  {
-   "store": "Selver",
    "name": "Õlu Öö, PÕHJALA, 330 ml",
    "url": "https://www.selver.ee/olu-oo-pohjala-330-ml",
    "ean": "4742976010015",
@@ -1362,6 +1346,22 @@
    "per_can": 2.99,
    "beer": "öö",
    "per_litre": 9.06
+  },
+  {
+   "store": "Selver",
+   "name": "Õlu Uus Maailm, PÕHJALA, 440 ml",
+   "url": "https://www.selver.ee/olu-uus-maailm-pohjala-440-ml",
+   "ean": "4742976018981",
+   "key": "uus maailm",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 3.49,
+   "best": 3.49,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.49,
+   "beer": "uus maailm",
+   "per_litre": 7.93
   },
   {
    "store": "Selver",

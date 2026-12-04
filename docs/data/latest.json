@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:18+00:00",
+ "updated": "2026-12-04T06:57+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,7 +8,13 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [],
+ "review": [
+  {
+   "store": "Rimi",
+   "name": "Tualettpaber Zewa Deluxe Pure White 3k. 8rul.",
+   "note": "price per roll 0.774 € yesterday, 0.461 € today"
+  }
+ ],
  "offers": [
   {
    "store": "Bauhof",
@@ -88,6 +94,21 @@
    "per_roll": 0.437
   },
   {
+   "store": "Rimi",
+   "id": "768328",
+   "name": "Tualettpaber Zewa Deluxe Pure White 3k. 8rul.",
+   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-pure-white-3k-8rul-/p/768328",
+   "rolls": 8,
+   "regular": 6.19,
+   "campaign": null,
+   "loyalty": 3.69,
+   "loyalty_label": "Rimi kaart",
+   "valid_until": null,
+   "best": 3.69,
+   "best_type": "loyalty",
+   "per_roll": 0.461
+  },
+  {
    "store": "Coop Lasnamäe (Wolt)",
    "id": "63ed786223430d03e267d36b",
    "name": "Zewa Deluxe Delicate Care tualettpaber 3-kihiline, 16 rulli",
@@ -103,6 +124,36 @@
    "best": 8.18,
    "best_type": "regular",
    "per_roll": 0.511
+  },
+  {
+   "store": "Rimi",
+   "id": "7065659",
+   "name": "Tualettpaber Zewa deluxe lavender 8rulli",
+   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-lavender-8rulli/p/7065659",
+   "rolls": 8,
+   "regular": 6.19,
+   "campaign": null,
+   "loyalty": 4.29,
+   "loyalty_label": "Rimi kaart",
+   "valid_until": null,
+   "best": 4.29,
+   "best_type": "loyalty",
+   "per_roll": 0.536
+  },
+  {
+   "store": "Rimi",
+   "id": "423097",
+   "name": "Tualettpaber Zewa Deluxe 8 rulli",
+   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-8-rulli/p/423097",
+   "rolls": 8,
+   "regular": 6.19,
+   "campaign": null,
+   "loyalty": 4.29,
+   "loyalty_label": "Rimi kaart",
+   "valid_until": null,
+   "best": 4.29,
+   "best_type": "loyalty",
+   "per_roll": 0.536
   },
   {
    "store": "Bauhof",
@@ -148,6 +199,21 @@
    "best": 4.59,
    "best_type": "loyalty",
    "per_roll": 0.574
+  },
+  {
+   "store": "Rimi",
+   "id": "768612",
+   "name": "Tualettpaber Zewa ns 4 rulli",
+   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-ns-4-rulli/p/768612",
+   "rolls": 4,
+   "regular": 3.39,
+   "campaign": null,
+   "loyalty": 2.69,
+   "loyalty_label": "Rimi kaart",
+   "valid_until": null,
+   "best": 2.69,
+   "best_type": "loyalty",
+   "per_roll": 0.672
   },
   {
    "store": "K-Rauta",
@@ -240,51 +306,6 @@
    "best": 6.09,
    "best_type": "regular",
    "per_roll": 0.761
-  },
-  {
-   "store": "Rimi",
-   "id": "768328",
-   "name": "Tualettpaber Zewa Deluxe Pure White 3k. 8rul.",
-   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-pure-white-3k-8rul-/p/768328",
-   "rolls": 8,
-   "regular": 6.19,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 6.19,
-   "best_type": "regular",
-   "per_roll": 0.774
-  },
-  {
-   "store": "Rimi",
-   "id": "7065659",
-   "name": "Tualettpaber Zewa deluxe lavender 8rulli",
-   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-lavender-8rulli/p/7065659",
-   "rolls": 8,
-   "regular": 6.19,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 6.19,
-   "best_type": "regular",
-   "per_roll": 0.774
-  },
-  {
-   "store": "Rimi",
-   "id": "423097",
-   "name": "Tualettpaber Zewa Deluxe 8 rulli",
-   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-deluxe-8-rulli/p/423097",
-   "rolls": 8,
-   "regular": 6.19,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 6.19,
-   "best_type": "regular",
-   "per_roll": 0.774
   },
   {
    "store": "Barbora",
@@ -413,21 +434,6 @@
    "per_roll": 0.838
   },
   {
-   "store": "Rimi",
-   "id": "768612",
-   "name": "Tualettpaber Zewa ns 4 rulli",
-   "url": "https://www.rimi.ee/epood/ee/tooted/puhastusvahendid/majapidamispaber-ja-tualettpaber/tualettpaber/tualettpaber-zewa-ns-4-rulli/p/768612",
-   "rolls": 4,
-   "regular": 3.39,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 3.39,
-   "best_type": "regular",
-   "per_roll": 0.848
-  },
-  {
    "store": "Coop Lasnamäe (Wolt)",
    "id": "63ed786223430d03e267d3be",
    "name": "Zewa Deluxe tualettpaber 3-kihiline, 8rl",
@@ -482,7 +488,7 @@
    "count": 4,
    "last_ok": "2026-12-04",
    "error": null,
-   "warning": "product 768328 shows 0.46 € that was not read; layout may have changed; product 7065659 shows 0.54 € that was not read; layout may have changed; product 768612 shows 0.67 € that was not read; layout may have changed; product 423097 shows 0.54 € that was not read; layout may have changed"
+   "warning": null
   },
   "Barbora": {
    "ok": true,
