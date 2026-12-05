@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:58+00:00",
+ "updated": "2026-12-05T12:02+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -27,6 +27,12 @@
    "key": "coastline cruiser",
    "name": "Coastline Cruiser",
    "volume_l": 0.44,
+   "alcohol_free": false
+  },
+  {
+   "key": "cocobänger",
+   "name": "Cocobänger",
+   "volume_l": null,
    "alcohol_free": false
   },
   {
@@ -1124,6 +1130,22 @@
    "per_litre": null
   },
   {
+   "store": "Põhjala e-shop",
+   "name": "Cocobänger",
+   "url": "https://shop.pohjalabeer.com/product/cocobanger/",
+   "ean": "4742976011616",
+   "key": "cocobänger",
+   "pack": 1,
+   "volume_l": null,
+   "regular": 3.69,
+   "best": 3.69,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.69,
+   "beer": "cocobänger",
+   "per_litre": null
+  },
+  {
    "store": "Selver",
    "name": "Treeninglaager, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/treeninglaager-pohjala-440-ml",
@@ -1461,38 +1483,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Jõuluporter 10%vol 0,33l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/tume-olu/olu-pohjala-jouluporter-10-vol-0-33l/p/1377228",
-   "ean": null,
-   "key": "jõuluporter",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 3.99,
-   "best": 3.99,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.99,
-   "beer": "jõuluporter",
-   "per_litre": 12.09
-  },
-  {
-   "store": "Rimi",
-   "name": "Õlu GF Põhjala 3,5% 0,44l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-gf-pohjala-3-5-0-44l/p/1376626",
-   "ean": null,
-   "key": "gf",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.49,
-   "best": 3.49,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.49,
-   "beer": "gf",
-   "per_litre": 7.93
-  },
-  {
-   "store": "Rimi",
    "name": "Õlu Põhjala Käbi 6%vol 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kabi-6-vol-0-33l/p/1377227",
    "ean": null,
@@ -1509,6 +1499,22 @@
   },
   {
    "store": "Rimi",
+   "name": "Õlu Põhjala Jõuluporter 10%vol 0,33l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/tume-olu/olu-pohjala-jouluporter-10-vol-0-33l/p/1377228",
+   "ean": null,
+   "key": "jõuluporter",
+   "pack": 1,
+   "volume_l": 0.33,
+   "regular": 3.99,
+   "best": 3.99,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.99,
+   "beer": "jõuluporter",
+   "per_litre": 12.09
+  },
+  {
+   "store": "Rimi",
    "name": "Õlu Põhjala Kirsiõlu 5,5%vol 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kirsiolu-5-5-vol-0-33l/p/1377234",
    "ean": null,
@@ -1522,6 +1528,22 @@
    "per_can": 3.29,
    "beer": "kirsiõlu",
    "per_litre": 9.97
+  },
+  {
+   "store": "Rimi",
+   "name": "Õlu GF Põhjala 3,5% 0,44l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-gf-pohjala-3-5-0-44l/p/1376626",
+   "ean": null,
+   "key": "gf",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 3.49,
+   "best": 3.49,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.49,
+   "beer": "gf",
+   "per_litre": 7.93
   },
   {
    "store": "Rimi",
@@ -1589,6 +1611,22 @@
   },
   {
    "store": "Rimi",
+   "name": "Alkoholivaba õlu Põhjala Laager 0 0,44l prk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alkoholivaba-olu-pohjala-laager-0-0-44l-prk/p/1374202",
+   "ean": null,
+   "key": "laager 0",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 2.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.29,
+   "beer": "laager 0",
+   "per_litre": 5.2
+  },
+  {
+   "store": "Rimi",
    "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
    "ean": null,
@@ -1618,22 +1656,6 @@
    "per_can": 2.49,
    "beer": "saturnus",
    "per_litre": 5.66
-  },
-  {
-   "store": "Rimi",
-   "name": "Alkoholivaba õlu Põhjala Laager 0 0,44l prk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alkoholivaba-olu-pohjala-laager-0-0-44l-prk/p/1374202",
-   "ean": null,
-   "key": "laager 0",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 2.29,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.29,
-   "beer": "laager 0",
-   "per_litre": 5.2
   },
   {
    "store": "Rimi",
@@ -2553,57 +2575,57 @@
  "status": {
   "Põhjala e-shop": {
    "ok": true,
-   "count": 54,
-   "last_ok": "2026-12-04",
+   "count": 55,
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 16,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 18,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 24,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "error": null,
    "warning": null
   }
