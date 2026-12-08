@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:29+00:00",
+ "updated": "2026-12-08T14:29+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -57,18 +57,33 @@
   },
   {
    "store": "Barbora",
+   "id": "1082538",
+   "name": "Püksmähkmed HUGGIES Boy S5 12-17kg 68tk",
+   "url": "https://barbora.ee/p/puksmahkmed-huggies-boy-s-5-12-17-kg-68-tk",
+   "rolls": 68,
+   "regular": 27.89,
+   "campaign": null,
+   "loyalty": 20.92,
+   "loyalty_label": "AITÄH kaart",
+   "valid_until": null,
+   "best": 20.92,
+   "best_type": "loyalty",
+   "per_roll": 0.308
+  },
+  {
+   "store": "Barbora",
    "id": "1253351",
    "name": "Püksmähkmed HUGGIES S5 Boy 12-17kg 48tk",
    "url": "https://barbora.ee/p/puksmahkmed-huggies-s-5-boy-12-17-kg-48-tk",
    "rolls": 48,
    "regular": 20.29,
    "campaign": null,
-   "loyalty": 12.99,
+   "loyalty": 15.22,
    "loyalty_label": "AITÄH kaart",
    "valid_until": null,
-   "best": 12.99,
+   "best": 15.22,
    "best_type": "loyalty",
-   "per_roll": 0.271
+   "per_roll": 0.317
   },
   {
    "store": "Lapseriided.com",
@@ -135,21 +150,6 @@
    "per_roll": 0.393
   },
   {
-   "store": "Barbora",
-   "id": "1082538",
-   "name": "Püksmähkmed HUGGIES Boy S5 12-17kg 68tk",
-   "url": "https://barbora.ee/p/puksmahkmed-huggies-boy-s-5-12-17-kg-68-tk",
-   "rolls": 68,
-   "regular": 27.89,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 27.89,
-   "best_type": "regular",
-   "per_roll": 0.41
-  },
-  {
    "store": "Coop",
    "id": "13734",
    "name": "Püksmähkmed Huggies Pants LM 5 Box Boy 12-17kg68tk",
@@ -173,12 +173,12 @@
    "rolls": 48,
    "regular": 31.59,
    "campaign": null,
-   "loyalty": 20.09,
+   "loyalty": 20.04,
    "loyalty_label": "Lojaalsushind",
    "valid_until": null,
-   "best": 20.09,
+   "best": 20.04,
    "best_type": "loyalty",
-   "per_roll": 0.419
+   "per_roll": 0.417
   },
   {
    "store": "Rimi",
@@ -265,70 +265,70 @@
   "Selver": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Lapseriided.com": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "DEPO": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "Juku": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "error": null,
    "warning": null
   }
