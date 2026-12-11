@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:15+00:00",
+ "updated": "2026-12-11T19:38+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -1515,6 +1515,22 @@
   },
   {
    "store": "Rimi",
+   "name": "Õlu Põhjala Käbi 6%vol 0,33l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kabi-6-vol-0-33l/p/1377227",
+   "ean": null,
+   "key": "käbi",
+   "pack": 1,
+   "volume_l": 0.33,
+   "regular": 3.29,
+   "best": 3.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.29,
+   "beer": "käbi",
+   "per_litre": 9.97
+  },
+  {
+   "store": "Rimi",
    "name": "Õlu Prenzlauer Berg Põhjala 4,5% 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-prenzlauer-berg-pohjala-4-5-0-33l/p/1368593",
    "ean": null,
@@ -1547,22 +1563,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Käbi 6%vol 0,33l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kabi-6-vol-0-33l/p/1377227",
-   "ean": null,
-   "key": "käbi",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 3.29,
-   "best": 3.29,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.29,
-   "beer": "käbi",
-   "per_litre": 9.97
-  },
-  {
-   "store": "Rimi",
    "name": "Alk.vaba õlu Põhjala Prenzlauer 0 0,33l purk",
    "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-vaba-olu-pohjala-prenzlauer-0-0-33l-purk/p/1369248",
    "ean": null,
@@ -1579,22 +1579,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Alk.v. õlu Põhjala Treeninglaager 0,5% 0,44l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-pohjala-treeninglaager-0-5-0-44l/p/1374838",
-   "ean": null,
-   "key": "treeninglaager",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.69,
-   "best": 2.69,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.69,
-   "beer": "treeninglaager",
-   "per_litre": 6.11
-  },
-  {
-   "store": "Rimi",
    "name": "Õlu Põhjala Velvet Winter 8%vol 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/tume-olu/olu-pohjala-velvet-winter-8-vol-0-33l/p/1377233",
    "ean": null,
@@ -1608,6 +1592,22 @@
    "per_can": 3.99,
    "beer": "velvet winter",
    "per_litre": 12.09
+  },
+  {
+   "store": "Rimi",
+   "name": "Alk.v. õlu Põhjala Treeninglaager 0,5% 0,44l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-pohjala-treeninglaager-0-5-0-44l/p/1374838",
+   "ean": null,
+   "key": "treeninglaager",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.69,
+   "best": 2.69,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.69,
+   "beer": "treeninglaager",
+   "per_litre": 6.11
   },
   {
    "store": "Rimi",
@@ -2576,56 +2576,56 @@
   "Põhjala e-shop": {
    "ok": true,
    "count": 56,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 16,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 17,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 24,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "error": null,
    "warning": null
   }
