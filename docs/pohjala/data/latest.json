@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:17+00:00",
+ "updated": "2026-12-13T17:47+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -277,22 +277,6 @@
   },
   {
    "store": "Põhjala e-shop",
-   "name": "Velvet Winter",
-   "url": "https://shop.pohjalabeer.com/product/pohjala-velvet-winter-8/",
-   "ean": "4742976019360",
-   "key": "velvet winter",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 3.19,
-   "best": 3.19,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.19,
-   "beer": "velvet winter",
-   "per_litre": 9.67
-  },
-  {
-   "store": "Põhjala e-shop",
    "name": "Ars Obscura",
    "url": "https://shop.pohjalabeer.com/product/ars-obscura/",
    "ean": "4742976019766",
@@ -354,22 +338,6 @@
    "per_can": 2.99,
    "beer": "käbi",
    "per_litre": 9.06
-  },
-  {
-   "store": "Põhjala e-shop",
-   "name": "Kirsiõlu",
-   "url": "https://shop.pohjalabeer.com/product/kirsiolu/",
-   "ean": "4742976019322",
-   "key": "kirsiõlu",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 2.89,
-   "best": 2.89,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.89,
-   "beer": "kirsiõlu",
-   "per_litre": 8.76
   },
   {
    "store": "Põhjala e-shop",
@@ -1509,22 +1477,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Alk.v. õlu Treen.laager Vaarika Põhjala 0,44l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-treen-laager-vaarika-pohjala-0-44l/p/1376637",
-   "ean": null,
-   "key": "treeninglaager vaarikas",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.49,
-   "best": 2.49,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.49,
-   "beer": "treeninglaager vaarikas",
-   "per_litre": 5.66
-  },
-  {
-   "store": "Rimi",
    "name": "Õlu Põhjala Käbi 6%vol 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kabi-6-vol-0-33l/p/1377227",
    "ean": null,
@@ -1538,6 +1490,22 @@
    "per_can": 3.29,
    "beer": "käbi",
    "per_litre": 9.97
+  },
+  {
+   "store": "Rimi",
+   "name": "Alk.v. õlu Treen.laager Vaarika Põhjala 0,44l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-treen-laager-vaarika-pohjala-0-44l/p/1376637",
+   "ean": null,
+   "key": "treeninglaager vaarikas",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.49,
+   "best": 2.49,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.49,
+   "beer": "treeninglaager vaarikas",
+   "per_litre": 5.66
   },
   {
    "store": "Rimi",
@@ -2230,22 +2198,6 @@
   },
   {
    "store": "Kaupmees",
-   "name": "PÕHJALA õlu Laager hele 4,7% 44cl 6-pakk (purk)",
-   "url": "https://www.kaupmees.ee/et/pohjala-olu-laager-hele-4-7-44cl-6-pakk-purk-c100834",
-   "ean": null,
-   "key": "laager",
-   "pack": 6,
-   "volume_l": 0.44,
-   "regular": 11.25,
-   "best": 11.25,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 1.875,
-   "beer": "laager",
-   "per_litre": 4.26
-  },
-  {
-   "store": "Kaupmees",
    "name": "PÕHJALA õlu Laager hele 4,7% 44cl(purk)",
    "url": "https://www.kaupmees.ee/et/pohjala-olu-laager-hele-4-7-44cl-purk-c92116",
    "ean": null,
@@ -2499,8 +2451,7 @@
    "loyalty_label": null,
    "per_can": 2.99,
    "beer": "kosmos",
-   "per_litre": 6.8,
-   "stale": true
+   "per_litre": 6.8
   },
   {
    "store": "Viinarannasta",
@@ -2516,8 +2467,7 @@
    "loyalty_label": null,
    "per_can": 1.665,
    "beer": "laager",
-   "per_litre": 3.78,
-   "stale": true
+   "per_litre": 3.78
   },
   {
    "store": "Viinarannasta",
@@ -2533,8 +2483,7 @@
    "loyalty_label": null,
    "per_can": 1.99,
    "beer": "laager",
-   "per_litre": 4.52,
-   "stale": true
+   "per_litre": 4.52
   },
   {
    "store": "Viinarannasta",
@@ -2550,65 +2499,65 @@
    "loyalty_label": null,
    "per_can": 2.7,
    "beer": "virmalised",
-   "per_litre": 8.18,
-   "stale": true
+   "per_litre": 8.18
   }
  ],
  "status": {
   "Põhjala e-shop": {
    "ok": true,
-   "count": 55,
-   "last_ok": "2026-12-12",
+   "count": 53,
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 16,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 17,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
-   "count": 24,
-   "last_ok": "2026-12-12",
+   "count": 23,
+   "last_ok": "2026-12-13",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
-   "ok": false,
-   "count": 0,
-   "last_ok": "2026-12-11",
-   "error": "Challenged: bot check page instead of results (Imunify360); last prices kept"
+   "ok": true,
+   "count": 4,
+   "last_ok": "2026-12-13",
+   "error": null,
+   "warning": null
   }
  }
 }
