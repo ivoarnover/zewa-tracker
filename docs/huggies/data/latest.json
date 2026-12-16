@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:09+00:00",
+ "updated": "2026-12-16T14:25+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -10,6 +10,21 @@
  },
  "review": [],
  "offers": [
+  {
+   "store": "Juku",
+   "id": "1030601-0112",
+   "name": "HUGGIES püksmähkmed S5 Boy D Box, 12-17kg, 68 tk., 2659131",
+   "url": "https://www.jukukeskus.ee/et/huggies-mahkmed-s5-boy-12-17kg-68-tk-1030601-0112",
+   "rolls": 68,
+   "regular": 28.49,
+   "campaign": 17.09,
+   "loyalty": null,
+   "loyalty_label": null,
+   "valid_until": null,
+   "best": 17.09,
+   "best_type": "campaign",
+   "per_roll": 0.251
+  },
   {
    "store": "Juku",
    "id": "1030602-0038",
@@ -281,7 +296,7 @@
    "count": 2,
    "last_ok": "2026-12-16",
    "error": null,
-   "warning": "loyalty prices on 2 product(s) yesterday, none today; check the store page"
+   "warning": null
   },
   "Coop": {
    "ok": true,
@@ -320,7 +335,7 @@
   },
   "Juku": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "last_ok": "2026-12-16",
    "error": null,
    "warning": null

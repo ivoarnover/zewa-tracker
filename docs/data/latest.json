@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08+00:00",
+ "updated": "2026-12-16T14:24+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,28 +8,7 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa Delicate Care, 24 rul.",
-   "note": "price per roll 0.666 € yesterday, 0.312 € today"
-  },
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa Deluxe 8 rulli",
-   "note": "price per roll 0.536 € yesterday, 0.774 € today"
-  },
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa Deluxe Pure White 3k. 8rul.",
-   "note": "price per roll 0.461 € yesterday, 0.774 € today"
-  },
-  {
-   "store": "Rimi",
-   "name": "Tualettpaber Zewa deluxe lavender 8rulli",
-   "note": "price per roll 0.536 € yesterday, 0.774 € today"
-  }
- ],
+ "review": [],
  "offers": [
   {
    "store": "Bauhof",
@@ -140,36 +119,6 @@
    "per_roll": 0.511
   },
   {
-   "store": "K-Rauta",
-   "id": "164kl",
-   "name": "Tualettpaber Zewa Lavender Dreams, 3 kiht, 8 tk",
-   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-lavender-dreams-3-kiht-8-tk/164kl",
-   "rolls": 8,
-   "regular": 8.79,
-   "campaign": null,
-   "loyalty": 4.59,
-   "loyalty_label": "Lojaalsushind",
-   "valid_until": null,
-   "best": 4.59,
-   "best_type": "loyalty",
-   "per_roll": 0.574
-  },
-  {
-   "store": "K-Rauta",
-   "id": "9ewn",
-   "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk",
-   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-camomile-comfort-3072-19-3-kiht-8-tk/9ewn",
-   "rolls": 8,
-   "regular": 8.79,
-   "campaign": null,
-   "loyalty": 4.59,
-   "loyalty_label": "Lojaalsushind",
-   "valid_until": null,
-   "best": 4.59,
-   "best_type": "loyalty",
-   "per_roll": 0.574
-  },
-  {
    "store": "Bauhof",
    "id": "740232",
    "name": "TUALETTPABER ZEWA DELUXE DELICATE CARE 8 RULLI",
@@ -213,6 +162,36 @@
    "best": 2.85,
    "best_type": "loyalty",
    "per_roll": 0.713
+  },
+  {
+   "store": "K-Rauta",
+   "id": "164kl",
+   "name": "Tualettpaber Zewa Lavender Dreams, 3 kiht, 8 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-lavender-dreams-3-kiht-8-tk/164kl",
+   "rolls": 8,
+   "regular": 8.79,
+   "campaign": null,
+   "loyalty": 5.99,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 5.99,
+   "best_type": "loyalty",
+   "per_roll": 0.749
+  },
+  {
+   "store": "K-Rauta",
+   "id": "9ewn",
+   "name": "Tualettpaber Zewa Camomile Comfort 3072-19, 3 kiht, 8 tk",
+   "url": "https://www.k-rauta.ee/p/tualettpaber-zewa-camomile-comfort-3072-19-3-kiht-8-tk/9ewn",
+   "rolls": 8,
+   "regular": 8.79,
+   "campaign": null,
+   "loyalty": 5.99,
+   "loyalty_label": "Lojaalsushind",
+   "valid_until": null,
+   "best": 5.99,
+   "best_type": "loyalty",
+   "per_roll": 0.749
   },
   {
    "store": "Barbora",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:10+00:00",
+ "updated": "2026-12-16T14:26+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -268,22 +268,6 @@
    "per_can": 7.09,
    "beer": "real good time x lervig",
    "per_litre": null
-  },
-  {
-   "store": "Põhjala e-shop",
-   "name": "Velvet Winter",
-   "url": "https://shop.pohjalabeer.com/product/pohjala-velvet-winter-8/",
-   "ean": "4742976019360",
-   "key": "velvet winter",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 3.19,
-   "best": 3.19,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.19,
-   "beer": "velvet winter",
-   "per_litre": 9.67
   },
   {
    "store": "Põhjala e-shop",
@@ -1183,22 +1167,6 @@
   },
   {
    "store": "Selver",
-   "name": "Punane Laager, PÕHJALA, 440 ml",
-   "url": "https://www.selver.ee/punane-laager-pohjala-440-ml",
-   "ean": "4742976016734",
-   "key": "punane laager",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 1.79,
-   "best_type": "campaign",
-   "loyalty_label": null,
-   "per_can": 1.79,
-   "beer": "punane laager",
-   "per_litre": 4.07
-  },
-  {
-   "store": "Selver",
    "name": "Kosmos, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/kosmos-pohjala-440-ml",
    "ean": "4742976018028",
@@ -1228,6 +1196,22 @@
    "per_can": 2.99,
    "beer": "velvet winter",
    "per_litre": 9.06
+  },
+  {
+   "store": "Selver",
+   "name": "Punane Laager, PÕHJALA, 440 ml",
+   "url": "https://www.selver.ee/punane-laager-pohjala-440-ml",
+   "ean": "4742976016734",
+   "key": "punane laager",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 1.79,
+   "best_type": "campaign",
+   "loyalty_label": null,
+   "per_can": 1.79,
+   "beer": "punane laager",
+   "per_litre": 4.07
   },
   {
    "store": "Selver",
@@ -1263,22 +1247,6 @@
   },
   {
    "store": "Selver",
-   "name": "Saturnus, PÕHJALA, 440 ml",
-   "url": "https://www.selver.ee/saturnus-pohjala-440-ml",
-   "ean": "4742976015911",
-   "key": "saturnus",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.09,
-   "best": 1.99,
-   "best_type": "campaign",
-   "loyalty_label": null,
-   "per_can": 1.99,
-   "beer": "saturnus",
-   "per_litre": 4.52
-  },
-  {
-   "store": "Selver",
    "name": "Õlu Orange Gose, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/olu-orange-gose-pohjala-440-ml",
    "ean": "4742976019001",
@@ -1292,6 +1260,22 @@
    "per_can": 3.39,
    "beer": "orange gose",
    "per_litre": 7.7
+  },
+  {
+   "store": "Selver",
+   "name": "Saturnus, PÕHJALA, 440 ml",
+   "url": "https://www.selver.ee/saturnus-pohjala-440-ml",
+   "ean": "4742976015911",
+   "key": "saturnus",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 3.09,
+   "best": 1.99,
+   "best_type": "campaign",
+   "loyalty_label": null,
+   "per_can": 1.99,
+   "beer": "saturnus",
+   "per_litre": 4.52
   },
   {
    "store": "Selver",
@@ -1311,22 +1295,6 @@
   },
   {
    "store": "Selver",
-   "name": "Õlu Öö, PÕHJALA, 330 ml",
-   "url": "https://www.selver.ee/olu-oo-pohjala-330-ml",
-   "ean": "4742976010015",
-   "key": "öö",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 4.09,
-   "best": 2.99,
-   "best_type": "campaign",
-   "loyalty_label": null,
-   "per_can": 2.99,
-   "beer": "öö",
-   "per_litre": 9.06
-  },
-  {
-   "store": "Selver",
    "name": "Õlu Uus Maailm, PÕHJALA, 440 ml",
    "url": "https://www.selver.ee/olu-uus-maailm-pohjala-440-ml",
    "ean": "4742976018981",
@@ -1340,6 +1308,22 @@
    "per_can": 3.49,
    "beer": "uus maailm",
    "per_litre": 7.93
+  },
+  {
+   "store": "Selver",
+   "name": "Õlu Öö, PÕHJALA, 330 ml",
+   "url": "https://www.selver.ee/olu-oo-pohjala-330-ml",
+   "ean": "4742976010015",
+   "key": "öö",
+   "pack": 1,
+   "volume_l": 0.33,
+   "regular": 4.09,
+   "best": 2.99,
+   "best_type": "campaign",
+   "loyalty_label": null,
+   "per_can": 2.99,
+   "beer": "öö",
+   "per_litre": 9.06
   },
   {
    "store": "Selver",
@@ -1439,22 +1423,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Kirsiõlu 5,5%vol 0,33l",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kirsiolu-5-5-vol-0-33l/p/1377234",
-   "ean": null,
-   "key": "kirsiõlu",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 2.59,
-   "best": 2.59,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.59,
-   "beer": "kirsiõlu",
-   "per_litre": 7.85
-  },
-  {
-   "store": "Rimi",
    "name": "Õlu Prenzlauer Berg Põhjala 4,5% 0,33l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-prenzlauer-berg-pohjala-4-5-0-33l/p/1368593",
    "ean": null,
@@ -1503,19 +1471,19 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Saturnus 5%vol 0,440l purk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-saturnus-5-vol-0-440l-purk/p/1372969",
+   "name": "Õlu Põhjala Kirsiõlu 5,5%vol 0,33l",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-kirsiolu-5-5-vol-0-33l/p/1377234",
    "ean": null,
-   "key": "saturnus",
+   "key": "kirsiõlu",
    "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.15,
-   "best": 3.15,
+   "volume_l": 0.33,
+   "regular": 2.59,
+   "best": 2.59,
    "best_type": "regular",
    "loyalty_label": null,
-   "per_can": 3.15,
-   "beer": "saturnus",
-   "per_litre": 7.16
+   "per_can": 2.59,
+   "beer": "kirsiõlu",
+   "per_litre": 7.85
   },
   {
    "store": "Rimi",
@@ -1535,19 +1503,19 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
+   "name": "Õlu Põhjala Saturnus 5%vol 0,440l purk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-saturnus-5-vol-0-440l-purk/p/1372969",
    "ean": null,
-   "key": "punane laager",
+   "key": "saturnus",
    "pack": 1,
    "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 2.29,
+   "regular": 3.15,
+   "best": 3.15,
    "best_type": "regular",
    "loyalty_label": null,
-   "per_can": 2.29,
-   "beer": "punane laager",
-   "per_litre": 5.2
+   "per_can": 3.15,
+   "beer": "saturnus",
+   "per_litre": 7.16
   },
   {
    "store": "Rimi",
@@ -1563,6 +1531,22 @@
    "loyalty_label": null,
    "per_can": 2.29,
    "beer": "laager 0",
+   "per_litre": 5.2
+  },
+  {
+   "store": "Rimi",
+   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
+   "ean": null,
+   "key": "punane laager",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 2.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.29,
+   "beer": "punane laager",
    "per_litre": 5.2
   },
   {
@@ -2515,7 +2499,7 @@
  "status": {
   "Põhjala e-shop": {
    "ok": true,
-   "count": 53,
+   "count": 52,
    "last_ok": "2026-12-16",
    "error": null,
    "warning": null
