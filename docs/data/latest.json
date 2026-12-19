@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:37+00:00",
+ "updated": "2026-12-19T09:15+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -349,22 +349,6 @@
   },
   {
    "store": "Selver",
-   "id": "H000038678",
-   "name": "Tualettpaber Deluxe, 3-kihiline, ZEWA, 8 rl",
-   "url": "https://www.selver.ee/tualettpaber-deluxe-3-kihiline-zewa-8-rl",
-   "rolls": 8,
-   "regular": 6.29,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": "Partnerkaart",
-   "valid_until": null,
-   "ean": "7322540055337",
-   "best": 6.29,
-   "best_type": "regular",
-   "per_roll": 0.786
-  },
-  {
-   "store": "Selver",
    "id": "H000069917",
    "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
    "url": "https://www.selver.ee/tualettpaber-deluxe-lavender-dreams-3-kihiline-zewa-8-rl",
@@ -375,6 +359,22 @@
    "loyalty_label": "Partnerkaart",
    "valid_until": null,
    "ean": "7322540409864",
+   "best": 6.29,
+   "best_type": "regular",
+   "per_roll": 0.786
+  },
+  {
+   "store": "Selver",
+   "id": "H000038678",
+   "name": "Tualettpaber Deluxe, 3-kihiline, ZEWA, 8 rl",
+   "url": "https://www.selver.ee/tualettpaber-deluxe-3-kihiline-zewa-8-rl",
+   "rolls": 8,
+   "regular": 6.29,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": "Partnerkaart",
+   "valid_until": null,
+   "ean": "7322540055337",
    "best": 6.29,
    "best_type": "regular",
    "per_roll": 0.786
@@ -465,56 +465,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "error": null,
    "warning": null
   }
