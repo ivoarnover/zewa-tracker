@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:26+00:00",
+ "updated": "2026-12-21T10:39+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -88,12 +88,6 @@
   {
    "key": "must kuld",
    "name": "Must Kuld",
-   "volume_l": null,
-   "alcohol_free": false
-  },
-  {
-   "key": "northern decadence",
-   "name": "Northern Decadence",
    "volume_l": null,
    "alcohol_free": false
   },
@@ -273,22 +267,6 @@
   },
   {
    "store": "Põhjala e-shop",
-   "name": "Velvet Winter",
-   "url": "https://shop.pohjalabeer.com/product/pohjala-velvet-winter-8/",
-   "ean": "4742976019360",
-   "key": "velvet winter",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 3.19,
-   "best": 3.19,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.19,
-   "beer": "velvet winter",
-   "per_litre": 9.67
-  },
-  {
-   "store": "Põhjala e-shop",
    "name": "Ars Obscura",
    "url": "https://shop.pohjalabeer.com/product/ars-obscura/",
    "ean": "4742976019766",
@@ -350,22 +328,6 @@
    "per_can": 2.99,
    "beer": "käbi",
    "per_litre": 9.06
-  },
-  {
-   "store": "Põhjala e-shop",
-   "name": "Kirsiõlu",
-   "url": "https://shop.pohjalabeer.com/product/kirsiolu/",
-   "ean": "4742976019322",
-   "key": "kirsiõlu",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 2.89,
-   "best": 2.89,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.89,
-   "beer": "kirsiõlu",
-   "per_litre": 8.76
   },
   {
    "store": "Põhjala e-shop",
@@ -494,22 +456,6 @@
    "per_can": 2.5,
    "beer": "sun city pineapple coconut lime",
    "per_litre": 5.68
-  },
-  {
-   "store": "Põhjala e-shop",
-   "name": "Northern Decadence",
-   "url": "https://shop.pohjalabeer.com/product/northern-decadence/",
-   "ean": "4742976018509",
-   "key": "northern decadence",
-   "pack": 1,
-   "volume_l": null,
-   "regular": 6.99,
-   "best": 6.99,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 6.99,
-   "beer": "northern decadence",
-   "per_litre": null
   },
   {
    "store": "Põhjala e-shop",
@@ -1490,6 +1436,22 @@
   },
   {
    "store": "Rimi",
+   "name": "Õlu Põhjala Värske 5%vol 0,44l purk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-varske-5-vol-0-44l-purk/p/1377361",
+   "ean": null,
+   "key": "värske",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.89,
+   "best": 2.89,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.89,
+   "beer": "värske",
+   "per_litre": 6.57
+  },
+  {
+   "store": "Rimi",
    "name": "Alkoholivaba õlu Põhjala Laager 0 0,44l prk",
    "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alkoholivaba-olu-pohjala-laager-0-0-44l-prk/p/1374202",
    "ean": null,
@@ -1522,38 +1484,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
-   "ean": null,
-   "key": "punane laager",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 2.29,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.29,
-   "beer": "punane laager",
-   "per_litre": 5.2
-  },
-  {
-   "store": "Rimi",
-   "name": "Õlu Põhjala Värske 5%vol 0,44l purk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-varske-5-vol-0-44l-purk/p/1377361",
-   "ean": null,
-   "key": "värske",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.89,
-   "best": 2.89,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.89,
-   "beer": "värske",
-   "per_litre": 6.57
-  },
-  {
-   "store": "Rimi",
    "name": "Alk.v. õlu Põhjala Treeninglaager 0,5% 0,44l",
    "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-pohjala-treeninglaager-0-5-0-44l/p/1374838",
    "ean": null,
@@ -1567,6 +1497,22 @@
    "per_can": 2.69,
    "beer": "treeninglaager",
    "per_litre": 6.11
+  },
+  {
+   "store": "Rimi",
+   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
+   "ean": null,
+   "key": "punane laager",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 2.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.29,
+   "beer": "punane laager",
+   "per_litre": 5.2
   },
   {
    "store": "Rimi",
@@ -2455,57 +2401,57 @@
  "status": {
   "Põhjala e-shop": {
    "ok": true,
-   "count": 51,
-   "last_ok": "2026-12-20",
+   "count": 48,
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 15,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 18,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 23,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "error": null,
    "warning": null
   }
