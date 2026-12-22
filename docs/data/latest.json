@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:36+00:00",
+ "updated": "2026-12-22T10:15+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -8,7 +8,18 @@
   "units": "rolls",
   "about": "Only Zewa Deluxe toilet paper is tracked (all variants, any pack size). Zewa Everyday and other lines are left out."
  },
- "review": [],
+ "review": [
+  {
+   "store": "Barbora",
+   "name": "WC paber ZEWA Deluxe valge, 3kih,8rl",
+   "note": "price per roll 0.761 € yesterday, 0.380 € today"
+  },
+  {
+   "store": "Barbora",
+   "name": "WC-paber ZEWA Deluxe White 3kih 24rl",
+   "note": "price per roll 0.750 € yesterday, 0.375 € today"
+  }
+ ],
  "offers": [
   {
    "store": "Bauhof",
@@ -41,6 +52,21 @@
    "per_roll": 0.312
   },
   {
+   "store": "Barbora",
+   "id": "948319",
+   "name": "WC-paber ZEWA Deluxe White 3kih 24rl",
+   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-white-3-kih-24-rl-48319",
+   "rolls": 24,
+   "regular": 17.99,
+   "campaign": null,
+   "loyalty": 8.99,
+   "loyalty_label": "AITÄH kaart",
+   "valid_until": null,
+   "best": 8.99,
+   "best_type": "loyalty",
+   "per_roll": 0.375
+  },
+  {
    "store": "K-Rauta",
    "id": "7qr7",
    "name": "Tualettpaber Zewa Deluxe Pure White, 3 kiht, 32 tk",
@@ -56,6 +82,21 @@
    "per_roll": 0.375
   },
   {
+   "store": "Barbora",
+   "id": "675489",
+   "name": "WC paber ZEWA Deluxe valge, 3kih,8rl",
+   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-valge-3-kih-8-rl",
+   "rolls": 8,
+   "regular": 6.09,
+   "campaign": null,
+   "loyalty": 3.04,
+   "loyalty_label": "AITÄH kaart",
+   "valid_until": null,
+   "best": 3.04,
+   "best_type": "loyalty",
+   "per_roll": 0.38
+  },
+  {
    "store": "Selver",
    "id": "H000038718",
    "name": "Tualettpaber Delux Delicate Care 3-kihiline, ZEWA, 16 rl",
@@ -65,6 +106,22 @@
    "campaign": null,
    "loyalty": null,
    "loyalty_label": "Partnerkaart",
+   "valid_until": null,
+   "ean": "7322540313321",
+   "best": 6.99,
+   "best_type": "regular",
+   "per_roll": 0.437
+  },
+  {
+   "store": "Coop",
+   "id": "21899",
+   "name": "Tualettpaber Zewa Deluxe Delicate Care 3kih 16tk",
+   "url": "https://coophaapsalu.ee/toode/t-paber-zewa-deluxe-16tk/",
+   "rolls": 16,
+   "regular": 6.99,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": null,
    "valid_until": null,
    "ean": "7322540313321",
    "best": 6.99,
@@ -194,21 +251,6 @@
    "per_roll": 0.749
   },
   {
-   "store": "Barbora",
-   "id": "948319",
-   "name": "WC-paber ZEWA Deluxe White 3kih 24rl",
-   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-white-3-kih-24-rl-48319",
-   "rolls": 24,
-   "regular": 17.99,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 17.99,
-   "best_type": "regular",
-   "per_roll": 0.75
-  },
-  {
    "store": "Selver",
    "id": "H000038719",
    "name": "Tualettpaber Deluxe Delicate Care, ZEWA, 8 rl",
@@ -220,21 +262,6 @@
    "loyalty_label": "Partnerkaart",
    "valid_until": null,
    "ean": "7322540313345",
-   "best": 6.09,
-   "best_type": "regular",
-   "per_roll": 0.761
-  },
-  {
-   "store": "Barbora",
-   "id": "675489",
-   "name": "WC paber ZEWA Deluxe valge, 3kih,8rl",
-   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-valge-3-kih-8-rl",
-   "rolls": 8,
-   "regular": 6.09,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
    "best": 6.09,
    "best_type": "regular",
    "per_roll": 0.761
@@ -301,21 +328,6 @@
    "per_roll": 0.774
   },
   {
-   "store": "Barbora",
-   "id": "746113",
-   "name": "WC paber ZEWA Deluxe Lavender 3kih 8rl",
-   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-lavender-3-kih-8-rl",
-   "rolls": 8,
-   "regular": 6.19,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 6.19,
-   "best_type": "regular",
-   "per_roll": 0.774
-  },
-  {
    "store": "Coop",
    "id": "78858",
    "name": "ZewaDeluxe t/paber 8tk Lavender Dreams",
@@ -349,22 +361,6 @@
   },
   {
    "store": "Selver",
-   "id": "H000069917",
-   "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
-   "url": "https://www.selver.ee/tualettpaber-deluxe-lavender-dreams-3-kihiline-zewa-8-rl",
-   "rolls": 8,
-   "regular": 6.29,
-   "campaign": null,
-   "loyalty": null,
-   "loyalty_label": "Partnerkaart",
-   "valid_until": null,
-   "ean": "7322540409864",
-   "best": 6.29,
-   "best_type": "regular",
-   "per_roll": 0.786
-  },
-  {
-   "store": "Selver",
    "id": "H000038678",
    "name": "Tualettpaber Deluxe, 3-kihiline, ZEWA, 8 rl",
    "url": "https://www.selver.ee/tualettpaber-deluxe-3-kihiline-zewa-8-rl",
@@ -375,6 +371,22 @@
    "loyalty_label": "Partnerkaart",
    "valid_until": null,
    "ean": "7322540055337",
+   "best": 6.29,
+   "best_type": "regular",
+   "per_roll": 0.786
+  },
+  {
+   "store": "Selver",
+   "id": "H000069917",
+   "name": "Tualettpaber Deluxe Lavender Dreams, 3-kihiline, ZEWA, 8 rl",
+   "url": "https://www.selver.ee/tualettpaber-deluxe-lavender-dreams-3-kihiline-zewa-8-rl",
+   "rolls": 8,
+   "regular": 6.29,
+   "campaign": null,
+   "loyalty": null,
+   "loyalty_label": "Partnerkaart",
+   "valid_until": null,
+   "ean": "7322540409864",
    "best": 6.29,
    "best_type": "regular",
    "per_roll": 0.786
@@ -465,56 +477,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
-   "count": 3,
-   "last_ok": "2026-12-21",
+   "count": 2,
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
-   "count": 4,
-   "last_ok": "2026-12-21",
+   "count": 5,
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "error": null,
    "warning": null
   }
