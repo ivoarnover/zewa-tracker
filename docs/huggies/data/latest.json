@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:26+00:00",
+ "updated": "2026-12-25T10:36+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -10,21 +10,6 @@
  },
  "review": [],
  "offers": [
-  {
-   "store": "Juku",
-   "id": "1030601-0112",
-   "name": "HUGGIES püksmähkmed S5 Boy D Box, 12-17kg, 68 tk., 2659131",
-   "url": "https://www.jukukeskus.ee/et/huggies-mahkmed-s5-boy-12-17kg-68-tk-1030601-0112",
-   "rolls": 68,
-   "regular": 28.49,
-   "campaign": 17.09,
-   "loyalty": null,
-   "loyalty_label": null,
-   "valid_until": null,
-   "best": 17.09,
-   "best_type": "campaign",
-   "per_roll": 0.251
-  },
   {
    "store": "Juku",
    "id": "1030602-0038",
@@ -76,14 +61,14 @@
    "name": "Mähkmed Pants Huggies 5.suur./12-17kg/48tk Boy",
    "url": "https://online.depo.ee/product/199094",
    "rolls": 48,
-   "regular": 13.58,
+   "regular": 13.45,
    "campaign": null,
    "loyalty": null,
    "loyalty_label": null,
    "valid_until": null,
-   "best": 13.58,
+   "best": 13.45,
    "best_type": "regular",
-   "per_roll": 0.283
+   "per_roll": 0.28
   },
   {
    "store": "Rimi",
@@ -280,70 +265,70 @@
   "Selver": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Lapseriided.com": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "DEPO": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Juku": {
    "ok": true,
-   "count": 2,
-   "last_ok": "2026-12-24",
+   "count": 1,
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   }

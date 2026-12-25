@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:24+00:00",
+ "updated": "2026-12-25T10:34+00:00",
  "good_price": 0.35,
  "product": {
   "title": "Zewa Deluxe Price Watch",
@@ -84,21 +84,6 @@
    "best": 3.04,
    "best_type": "loyalty",
    "per_roll": 0.38
-  },
-  {
-   "store": "Barbora",
-   "id": "746113",
-   "name": "WC paber ZEWA Deluxe Lavender 3kih 8rl",
-   "url": "https://barbora.ee/p/wc-paber-zewa-deluxe-lavender-3-kih-8-rl",
-   "rolls": 8,
-   "regular": 6.19,
-   "campaign": null,
-   "loyalty": 3.09,
-   "loyalty_label": "AITÄH kaart",
-   "valid_until": null,
-   "best": 3.09,
-   "best_type": "loyalty",
-   "per_roll": 0.386
   },
   {
    "store": "Selver",
@@ -481,56 +466,56 @@
   "Selver": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Bauhof": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
-   "count": 3,
-   "last_ok": "2026-12-24",
+   "count": 2,
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 3,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   },
   "K-Rauta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "error": null,
    "warning": null
   }
