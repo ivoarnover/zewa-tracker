@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:20+00:00",
+ "updated": "2026-12-28T11:32+00:00",
  "good_price": 0.3,
  "product": {
   "title": "Huggies Pants 5 Boy Price Watch",
@@ -23,7 +23,8 @@
    "valid_until": null,
    "best": 17.09,
    "best_type": "campaign",
-   "per_roll": 0.251
+   "per_roll": 0.251,
+   "stale": true
   },
   {
    "store": "Juku",
@@ -38,7 +39,8 @@
    "valid_until": null,
    "best": 12.59,
    "best_type": "campaign",
-   "per_roll": 0.262
+   "per_roll": 0.262,
+   "stale": true
   },
   {
    "store": "Barbora",
@@ -280,70 +282,69 @@
   "Selver": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Coop kliendileht": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Lapseriided.com": {
    "ok": true,
    "count": 5,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "DEPO": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Juku": {
-   "ok": true,
-   "count": 2,
+   "ok": false,
+   "count": 0,
    "last_ok": "2026-12-27",
-   "error": null,
-   "warning": null
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "K-Rauta": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   }

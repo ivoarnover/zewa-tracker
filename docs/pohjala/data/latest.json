@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:21+00:00",
+ "updated": "2026-12-28T11:33+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -47,12 +47,6 @@
    "key": "gf",
    "name": "Gf",
    "volume_l": 0.44,
-   "alcohol_free": false
-  },
-  {
-   "key": "gimme danger",
-   "name": "Gimme Danger",
-   "volume_l": null,
    "alcohol_free": false
   },
   {
@@ -264,6 +258,22 @@
    "per_can": 7.09,
    "beer": "real good time x lervig",
    "per_litre": null
+  },
+  {
+   "store": "Põhjala e-shop",
+   "name": "Velvet Winter",
+   "url": "https://shop.pohjalabeer.com/product/pohjala-velvet-winter-8/",
+   "ean": "4742976019360",
+   "key": "velvet winter",
+   "pack": 1,
+   "volume_l": 0.33,
+   "regular": 3.19,
+   "best": 3.19,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.19,
+   "beer": "velvet winter",
+   "per_litre": 9.67
   },
   {
    "store": "Põhjala e-shop",
@@ -1003,22 +1013,6 @@
   },
   {
    "store": "Põhjala e-shop",
-   "name": "Gimme Danger",
-   "url": "https://shop.pohjalabeer.com/product/gimme-danger/",
-   "ean": "4742976012293",
-   "key": "gimme danger",
-   "pack": 1,
-   "volume_l": null,
-   "regular": 2.79,
-   "best": 2.79,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.79,
-   "beer": "gimme danger",
-   "per_litre": null
-  },
-  {
-   "store": "Põhjala e-shop",
    "name": "Cocobänger",
    "url": "https://shop.pohjalabeer.com/product/cocobanger/",
    "ean": "4742976011616",
@@ -1484,22 +1478,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Uus Maailm 4,7%vol 0,44l purk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-uus-maailm-4-7-vol-0-44l-purk/p/1376971",
-   "ean": null,
-   "key": "uus maailm",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 3.49,
-   "best": 3.49,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 3.49,
-   "beer": "uus maailm",
-   "per_litre": 7.93
-  },
-  {
-   "store": "Rimi",
    "name": "Alk.v. õlu Treen.laager Vaarika Põhjala 0,44l",
    "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-treen-laager-vaarika-pohjala-0-44l/p/1376637",
    "ean": null,
@@ -1532,19 +1510,19 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
+   "name": "Õlu Põhjala Uus Maailm 4,7%vol 0,44l purk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-uus-maailm-4-7-vol-0-44l-purk/p/1376971",
    "ean": null,
-   "key": "punane laager",
+   "key": "uus maailm",
    "pack": 1,
    "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 2.29,
+   "regular": 3.49,
+   "best": 3.49,
    "best_type": "regular",
    "loyalty_label": null,
-   "per_can": 2.29,
-   "beer": "punane laager",
-   "per_litre": 5.2
+   "per_can": 3.49,
+   "beer": "uus maailm",
+   "per_litre": 7.93
   },
   {
    "store": "Rimi",
@@ -1561,6 +1539,22 @@
    "per_can": 3.49,
    "beer": "orange gose",
    "per_litre": 7.93
+  },
+  {
+   "store": "Rimi",
+   "name": "Õlu Põhjala Punane Laager 4,9%vol 0,44l prk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-punane-laager-4-9-vol-0-44l-prk/p/1374188",
+   "ean": null,
+   "key": "punane laager",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 2.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.29,
+   "beer": "punane laager",
+   "per_litre": 5.2
   },
   {
    "store": "Barbora",
@@ -2434,56 +2428,56 @@
   "Põhjala e-shop": {
    "ok": true,
    "count": 49,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 15,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 18,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 23,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null,
    "warning": null
   }
