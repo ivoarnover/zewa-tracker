@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:59+00:00",
+ "updated": "2027-01-01T11:08+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -1349,6 +1349,22 @@
   },
   {
    "store": "Rimi",
+   "name": "Õlu Põhjala Virmalised 6,5%vol 0,33l purk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-virmalised-6-5-vol-0-33l-purk/p/1368591",
+   "ean": null,
+   "key": "virmalised",
+   "pack": 1,
+   "volume_l": 0.33,
+   "regular": 3.19,
+   "best": 3.19,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 3.19,
+   "beer": "virmalised",
+   "per_litre": 9.67
+  },
+  {
+   "store": "Rimi",
    "name": "Õlu Õhtu Põhjala 5,5% 0,44l",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-ohtu-pohjala-5-5-0-44l/p/1376639",
    "ean": null,
@@ -1365,19 +1381,19 @@
   },
   {
    "store": "Rimi",
-   "name": "Õlu Põhjala Virmalised 6,5%vol 0,33l purk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-virmalised-6-5-vol-0-33l-purk/p/1368591",
+   "name": "Alk.vaba õlu Põhjala Prenzlauer 0 0,33l purk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-vaba-olu-pohjala-prenzlauer-0-0-33l-purk/p/1369248",
    "ean": null,
-   "key": "virmalised",
+   "key": "prenzlauer berg 0",
    "pack": 1,
    "volume_l": 0.33,
-   "regular": 3.19,
-   "best": 3.19,
+   "regular": 2.25,
+   "best": 2.25,
    "best_type": "regular",
    "loyalty_label": null,
-   "per_can": 3.19,
-   "beer": "virmalised",
-   "per_litre": 9.67
+   "per_can": 2.25,
+   "beer": "prenzlauer berg 0",
+   "per_litre": 6.82
   },
   {
    "store": "Rimi",
@@ -1414,22 +1430,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Alk.vaba õlu Põhjala Prenzlauer 0 0,33l purk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-vaba-olu-pohjala-prenzlauer-0-0-33l-purk/p/1369248",
-   "ean": null,
-   "key": "prenzlauer berg 0",
-   "pack": 1,
-   "volume_l": 0.33,
-   "regular": 2.25,
-   "best": 2.25,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.25,
-   "beer": "prenzlauer berg 0",
-   "per_litre": 6.82
-  },
-  {
-   "store": "Rimi",
    "name": "Õlu Põhjala Värske 5%vol 0,44l purk",
    "url": "https://www.rimi.ee/epood/ee/tooted/alkohol/olu/hele-olu/olu-pohjala-varske-5-vol-0-44l-purk/p/1377361",
    "ean": null,
@@ -1462,22 +1462,6 @@
   },
   {
    "store": "Rimi",
-   "name": "Alkoholivaba õlu Põhjala Laager 0 0,44l prk",
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alkoholivaba-olu-pohjala-laager-0-0-44l-prk/p/1374202",
-   "ean": null,
-   "key": "laager 0",
-   "pack": 1,
-   "volume_l": 0.44,
-   "regular": 2.29,
-   "best": 2.29,
-   "best_type": "regular",
-   "loyalty_label": null,
-   "per_can": 2.29,
-   "beer": "laager 0",
-   "per_litre": 5.2
-  },
-  {
-   "store": "Rimi",
    "name": "Alk.v. õlu Treen.laager Vaarika Põhjala 0,44l",
    "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alk-v-olu-treen-laager-vaarika-pohjala-0-44l/p/1376637",
    "ean": null,
@@ -1491,6 +1475,22 @@
    "per_can": 2.49,
    "beer": "treeninglaager vaarikas",
    "per_litre": 5.66
+  },
+  {
+   "store": "Rimi",
+   "name": "Alkoholivaba õlu Põhjala Laager 0 0,44l prk",
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/alkoholivabad-joogid/alkoholivaba-olu/alkoholivaba-olu-pohjala-laager-0-0-44l-prk/p/1374202",
+   "ean": null,
+   "key": "laager 0",
+   "pack": 1,
+   "volume_l": 0.44,
+   "regular": 2.29,
+   "best": 2.29,
+   "best_type": "regular",
+   "loyalty_label": null,
+   "per_can": 2.29,
+   "beer": "laager 0",
+   "per_litre": 5.2
   },
   {
    "store": "Rimi",
@@ -2428,56 +2428,56 @@
   "Põhjala e-shop": {
    "ok": true,
    "count": 49,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 15,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 18,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 23,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "error": null,
    "warning": null
   }
