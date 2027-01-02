@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:08+00:00",
+ "updated": "2027-01-02T10:26+00:00",
  "review": [
   {
    "store": "Kaupmees",
@@ -2428,56 +2428,56 @@
   "Põhjala e-shop": {
    "ok": true,
    "count": 49,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Selver": {
    "ok": true,
    "count": 15,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Rimi": {
    "ok": true,
    "count": 18,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Barbora": {
    "ok": true,
    "count": 13,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Coop": {
    "ok": true,
    "count": 14,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Coop Lasnamäe (Wolt)": {
    "ok": true,
    "count": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Kaupmees": {
    "ok": true,
    "count": 23,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   },
   "Viinarannasta": {
    "ok": true,
    "count": 4,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "error": null,
    "warning": null
   }
